@@ -1,0 +1,145 @@
+import React from "react";
+import clsx from "clsx";
+import { makeStyles } from "@material-ui/core/styles";
+import CircularProgress from "@material-ui/core/CircularProgress";
+import { green } from "@material-ui/core/colors";
+import Button from "@material-ui/core/Button";
+
+import _JSXStyle from "styled-jsx/style";
+
+import { WHITE_COLOR, THEME_COLOR } from "../../lib/config";
+import Wrapper from "../../hoc/wrapper";
+
+const useStyles = makeStyles((theme) => ({
+  root: {
+    display: "flex",
+    alignItems: "center",
+    width: "100%",
+    fontFamily: `"Poppins", "clanpro-medium", "sans-serif" !important`,
+  },
+  wrapper: {
+    margin: "10px 0",
+    position: "relative",
+    width: "100%",
+  },
+  buttonSuccess: {
+    backgroundColor: THEME_COLOR,
+    textTransform: "capitalize",
+    "&:hover": {
+      backgroundColor: THEME_COLOR,
+      opacity: 0.9,
+    },
+    "&:active": {
+      backgroundColor: THEME_COLOR,
+      color: WHITE_COLOR,
+    },
+    "&:focus": {
+      backgroundColor: THEME_COLOR,
+      color: WHITE_COLOR,
+    },
+  },
+  buttonProgress: {
+    color: THEME_COLOR,
+    position: "absolute",
+    top: "50%",
+    left: "50%",
+    marginTop: -12,
+    marginLeft: -12,
+    "&:hover": {
+      backgroundColor: THEME_COLOR,
+      opacity: 0.9,
+    },
+  },
+}));
+
+export default function CircularProgressButton(props) {
+  const classes = useStyles();
+  const [loading, setLoading] = React.useState(false);
+  const [success, setSuccess] = React.useState(false);
+  const timer = React.useRef();
+
+  const buttonClassname = clsx({
+    [classes.buttonSuccess]: success,
+  });
+
+  React.useEffect(() => {
+    return () => {
+      clearTimeout(timer.current);
+    };
+  }, []);
+
+  function handleButtonClick() {
+    if (!loading) {
+      setSuccess(false);
+      setLoading(true);
+      timer.current = setTimeout(() => {
+        setSuccess(true);
+        setLoading(false);
+      }, 2000);
+    }
+  }
+
+  const { buttonText, type, styles, btnClass } = props;
+
+  return (
+    <Wrapper>
+      <div className={classes.root}>
+        <div className={classes.wrapper}>
+          <Button
+            variant="contained"
+            // color="primary"
+            className={`${buttonClassname} ${btnClass}`}
+            disabled={props.loading || props.disabled}
+            onClick={props.onClick}
+            type={type || "button"}
+            style={styles ? { ...styles } : {}}
+          >
+            {buttonText}
+          </Button>
+          {props.loading && (
+            <CircularProgress size={24} className={classes.buttonProgress} />
+          )}
+        </div>
+      </div>
+
+      <style jsx>
+        {`
+          :global(.MuiButton-contained:hover) {
+            background-color: ${THEME_COLOR};
+            opacity: 0.7;
+            box-shadow: none !important;
+            text-transform: capitalize !important;
+            transition: 0.4s;
+          }
+          :global(.MuiButton-contained:focus) {
+            background-color: ${THEME_COLOR};
+            color: ${WHITE_COLOR} ;
+            text-transform: capitalize !important;
+            box-shadow: none !important;
+          }
+
+          :global(.MuiButton-contained:active) {
+            background-color: ${THEME_COLOR};
+            color: ${WHITE_COLOR};
+            text-transform: capitalize !important;
+            box-shadow: none !important;
+          }
+
+          :global(.MuiButton-contained) {
+            background-color: ${THEME_COLOR};
+            color: ${WHITE_COLOR};
+            text-transform: capitalize;
+            box-shadow: none !important;
+          }
+
+          :global(.MuiButton-contained.Mui-disabled) {
+            color: rgba(0, 0, 0, 0.26) !important;
+            text-transform: capitalize !important;
+            box-shadow: none !important;
+            background-color: rgba(0, 0, 0, 0.12) !important;
+          }
+        `}
+      </style>
+    </Wrapper>
+  );
+}

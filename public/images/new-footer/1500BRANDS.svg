@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="135" height="135" viewBox="0 0 135 135">
+  <defs>
+    <filter id="Ellipse_10" x="0" y="0" width="135" height="135" filterUnits="userSpaceOnUse">
+      <feOffset dx="1" dy="1" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="7.5" result="blur"/>
+      <feFlood flood-color="#b68150" flood-opacity="0.18"/>
+      <feComposite operator="in" in2="blur"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+  </defs>
+  <g id="Group_133098" data-name="Group 133098" transform="translate(-143.5 -7576.5)">
+    <g transform="matrix(1, 0, 0, 1, 143.5, 7576.5)" filter="url(#Ellipse_10)">
+      <circle id="Ellipse_10-2" data-name="Ellipse 10" cx="45" cy="45" r="45" transform="translate(21.5 21.5)" fill="#fff"/>
+    </g>
+    <path id="Path_176527" data-name="Path 176527" d="M183.33,103.637a5.166,5.166,0,0,0,2.951,4.659v19.688a.738.738,0,0,0,.738.738h10.329a.738.738,0,0,0,.738-.738v-9.592h7.378v9.592a.738.738,0,0,0,.738.738h10.329a.738.738,0,0,0,.738-.738V108.3a5.167,5.167,0,0,0,2.951-4.659v-5.9a.721.721,0,0,0-.085-.327l.007,0-5.165-10.329a.737.737,0,0,0-.66-.407H189.233a.738.738,0,0,0-.66.408l-5.165,10.329.006,0a.725.725,0,0,0-.084.326Zm1.476,0V98.472h7.378v5.165a3.689,3.689,0,0,1-7.378,0Zm30.987,23.609H206.94v-9.591a.738.738,0,0,0-.738-.738h-8.854a.738.738,0,0,0-.738.738v9.591h-8.854v-18.5a5.085,5.085,0,0,0,5.165-2.459,5.15,5.15,0,0,0,8.854,0,5.15,5.15,0,0,0,8.854,0,5.085,5.085,0,0,0,5.165,2.459ZM193.659,98.472h7.378v5.165a3.689,3.689,0,0,1-7.378,0Zm8.854,0h7.378v5.165a3.689,3.689,0,1,1-7.378,0Zm16.231,5.165a3.689,3.689,0,0,1-7.378,0V98.472h7.378ZM189.688,88.143h24.174L218.288,97H185.261Z" transform="translate(8.17 7534.832)" fill="#b68150" stroke="#b68150" stroke-width="0.1"/>
+  </g>
+</svg>

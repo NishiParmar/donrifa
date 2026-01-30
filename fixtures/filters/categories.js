@@ -1,0 +1,1 @@
+export const CategoriesData = ["Specialty Electrics", "Cookware", "Dinnerware", "Coffee Appliances", "Large Appliances"];

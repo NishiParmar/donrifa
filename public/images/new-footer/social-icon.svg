@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="274" height="45" viewBox="0 0 274 45">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectangle_27491" data-name="Rectangle 27491" width="45" height="45" fill="none"/>
+    </clipPath>
+  </defs>
+  <g id="Group_57081" data-name="Group 57081" transform="translate(-1033 -15850)">
+    <g id="Facebook_round_small" data-name="Facebook round small" transform="translate(1033 15850)" clip-path="url(#clip-path)">
+      <g id="Facebook_round_small-2" data-name="Facebook round small">
+        <g id="Social" transform="translate(17.857 15.143)">
+          <path id="Shape" d="M5.333,5.128V3.6c0-.689.158-1.038,1.271-1.038H8V0H5.671c-2.854,0-3.8,1.258-3.8,3.417V5.128H0V7.692H1.875v7.692H5.333V7.692h2.35L8,5.128Z" fill="#262626"/>
+        </g>
+        <g id="Rectangle_2" data-name="Rectangle 2" fill="none" stroke="#262626" stroke-miterlimit="10" stroke-width="1">
+          <rect width="45" height="45" rx="22.5" stroke="none"/>
+          <rect x="0.5" y="0.5" width="44" height="44" rx="22" fill="none"/>
+        </g>
+      </g>
+    </g>
+    <g id="Twitter_round_small" data-name="Twitter round small" transform="translate(1090 15850)" clip-path="url(#clip-path)">
+      <g id="Twitter_round_small-2" data-name="Twitter round small">
+        <path id="Shape-2" data-name="Shape" d="M16.9,1.629a7.009,7.009,0,0,1-1.991.548A3.479,3.479,0,0,0,16.432.258a6.889,6.889,0,0,1-2.2.841,3.466,3.466,0,0,0-6,2.37,3.394,3.394,0,0,0,.09.791A9.825,9.825,0,0,1,1.174.634,3.474,3.474,0,0,0,2.252,5.267,3.386,3.386,0,0,1,.677,4.834v.043a3.47,3.47,0,0,0,2.782,3.4,3.49,3.49,0,0,1-.913.122,3.271,3.271,0,0,1-.652-.064,3.472,3.472,0,0,0,3.241,2.41A6.951,6.951,0,0,1,.827,12.232,7.027,7.027,0,0,1,0,12.182,9.69,9.69,0,0,0,5.307,13.75a9.8,9.8,0,0,0,9.872-9.876c0-.15,0-.3-.011-.448a7.057,7.057,0,0,0,1.732-1.8Z" transform="translate(14 16.635)" fill="#262626"/>
+        <g id="Rectangle_2-2" data-name="Rectangle 2" fill="none" stroke="#262626" stroke-miterlimit="10" stroke-width="1">
+          <rect width="45" height="45" rx="22.5" stroke="none"/>
+          <rect x="0.5" y="0.5" width="44" height="44" rx="22" fill="none"/>
+        </g>
+      </g>
+    </g>
+    <g id="Google_round_small" data-name="Google round small" transform="translate(1148 15850)" clip-path="url(#clip-path)">
+      <g id="Google_round_small-2" data-name="Google round small">
+        <g id="Social-2" data-name="Social" transform="translate(14 17)">
+          <path id="Shape-3" data-name="Shape" d="M5.585,4.736V6.63H8.752A3.007,3.007,0,0,1,5.585,9.014a3.489,3.489,0,1,1,0-6.978,3.16,3.16,0,0,1,2.226.852L9.326,1.444A5.385,5.385,0,0,0,5.585,0a5.525,5.525,0,1,0,0,11.05,5.123,5.123,0,0,0,5.361-5.4,5.03,5.03,0,0,0-.088-.916Z" fill="#262626"/>
+          <path id="Shape-4" data-name="Shape" d="M4.787,1.579h-1.6V0H1.6V1.579H0V3.157H1.6V4.736H3.2V3.157H4.8" transform="translate(12.765 3.157)" fill="#262626"/>
+        </g>
+        <g id="Rectangle_2-3" data-name="Rectangle 2" fill="none" stroke="#262626" stroke-miterlimit="10" stroke-width="1">
+          <rect width="45" height="45" rx="22.5" stroke="none"/>
+          <rect x="0.5" y="0.5" width="44" height="44" rx="22" fill="none"/>
+        </g>
+      </g>
+    </g>
+    <g id="RSS_round_small" data-name="RSS round small" transform="translate(1205 15850)" clip-path="url(#clip-path)">
+      <g id="RSS_round_small-2" data-name="RSS round small">
+        <g id="basic_rss" transform="translate(16.511 15.511)">
+          <path id="Shape-5" data-name="Shape" d="M2.74,7.556A11.738,11.738,0,0,0,0,0" transform="translate(10.558 4.232)" fill="none" stroke="#262626" stroke-linejoin="bevel" stroke-miterlimit="10" stroke-width="1"/>
+          <path id="Shape-6" data-name="Shape" d="M9.047,4.232A11.762,11.762,0,0,0,0,0" transform="translate(1.511)" fill="none" stroke="#262626" stroke-linejoin="bevel" stroke-miterlimit="10" stroke-width="1"/>
+          <path id="Shape-7" data-name="Shape" d="M9.37,9.37A9.37,9.37,0,0,0,0,0" transform="translate(1.511 2.418)" fill="none" stroke="#262626" stroke-linejoin="bevel" stroke-miterlimit="10" stroke-width="1"/>
+          <path id="Shape-8" data-name="Shape" d="M6.952,6.952A6.952,6.952,0,0,0,0,0" transform="translate(1.511 4.836)" fill="none" stroke="#262626" stroke-linejoin="bevel" stroke-miterlimit="10" stroke-width="1"/>
+          <path id="Shape-9" data-name="Shape" d="M4.534,4.534A4.534,4.534,0,0,0,0,0" transform="translate(1.511 7.254)" fill="none" stroke="#262626" stroke-linejoin="bevel" stroke-miterlimit="10" stroke-width="1"/>
+          <circle id="Oval" cx="1.511" cy="1.511" r="1.511" transform="translate(0 10.276)" fill="none" stroke="#262626" stroke-linejoin="bevel" stroke-miterlimit="10" stroke-width="1"/>
+        </g>
+        <g id="Rectangle_2-4" data-name="Rectangle 2" fill="none" stroke="#262626" stroke-miterlimit="10" stroke-width="1">
+          <rect width="45" height="45" rx="22.5" stroke="none"/>
+          <rect x="0.5" y="0.5" width="44" height="44" rx="22" fill="none"/>
+        </g>
+      </g>
+    </g>
+    <g id="Mail_round_small" data-name="Mail round small" transform="translate(1262 15850)" clip-path="url(#clip-path)">
+      <g id="Mail_round_small-2" data-name="Mail round small">
+        <g id="Rectangle_2-5" data-name="Rectangle 2" fill="none" stroke="#262626" stroke-miterlimit="10" stroke-width="1">
+          <rect width="45" height="45" rx="22.5" stroke="none"/>
+          <rect x="0.5" y="0.5" width="44" height="44" rx="22" fill="none"/>
+        </g>
+        <g id="basic_mail" transform="translate(15 17)">
+          <rect id="Rectangle-path" width="14.401" height="11.111" fill="none" stroke="#262626" stroke-miterlimit="10" stroke-width="1"/>
+          <path id="Shape-10" data-name="Shape" d="M0,0,7.2,6.006,14.4,0" fill="none" stroke="#262626" stroke-miterlimit="10" stroke-width="1"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

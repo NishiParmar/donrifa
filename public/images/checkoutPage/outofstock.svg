@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="130.725" height="86.785" viewBox="0 0 130.725 86.785">
+  <g id="outofstock" transform="matrix(0.921, -0.391, 0.391, 0.921, -197.982, -343.728)">
+    <g id="Rectangle_22917" data-name="Rectangle 22917" transform="translate(28.945 438.508)" fill="rgba(255,255,255,0.59)" stroke="#f22424" stroke-width="1">
+      <rect width="124.411" height="41.47" rx="3" stroke="none"/>
+      <rect x="0.5" y="0.5" width="123.411" height="40.47" rx="2.5" fill="none"/>
+    </g>
+    <text id="OUT_OF_STOCK" data-name="OUT OF STOCK" transform="translate(46.218 467.442)" fill="#f22424" font-size="18" font-family="Oswald-Regular, Oswald" letter-spacing="-0.03em"><tspan x="0" y="0">OUT OF STOCK</tspan></text>
+  </g>
+</svg>

@@ -1,0 +1,51 @@
+@import "./base.scss";
+
+.navbar-brand {
+  margin-right: 0;
+}
+
+.headerLinks {
+  li {
+    margin: 0px 15px;
+  }
+}
+
+.headerLinkIcons {
+  height: 20px;
+}
+
+.mobileHeader {
+  // position: sticky;
+  position: fixed;
+  top: 0;
+  z-index: 999;
+  background: $white;
+
+  .input-group-prepend {
+    position: absolute;
+    left: 10px;
+    z-index: 999;
+    bottom: 10px;
+    width: 35px;
+    // background: #f7f5f5;
+  }
+  .input-group-text {
+    background: #f7f5f5;
+    border: none;
+  }
+  .generalSearchBox {
+    width: 100%;
+    margin: 0;
+    border: none;
+    background: #f7f5f5;
+    padding: 5px 10px;
+    border-radius: 3px;
+    height: 42px;
+    font-size: 14px;
+    padding-left: 2.5rem;
+    &:focus {
+      outline: none;
+      box-shadow: none;
+    }
+  }
+}

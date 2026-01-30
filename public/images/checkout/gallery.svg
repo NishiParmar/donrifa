@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="53" height="53" viewBox="0 0 53 53">
+  <g id="gallery" transform="translate(-161 -174)">
+    <circle id="Ellipse_443" data-name="Ellipse 443" cx="26.5" cy="26.5" r="26.5" transform="translate(161 174)" fill="#f0f4fa"/>
+    <g id="gallery_4_" data-name="gallery (4)" transform="translate(176 144.664)">
+      <g id="Group_30002" data-name="Group 30002" transform="translate(0 46.336)">
+        <g id="Group_30001" data-name="Group 30001">
+          <path id="Path_103221" data-name="Path 103221" d="M22.365,46.336H.951A.963.963,0,0,0,0,47.287v16.5a.963.963,0,0,0,.951.951H22.365a.963.963,0,0,0,.951-.951v-16.5A.929.929,0,0,0,22.365,46.336Zm-.951,11.387-3.886-3.1a.981.981,0,0,0-1.223.027l-4.375,3.8L6.142,51.934a1.077,1.077,0,0,0-.734-.326.987.987,0,0,0-.707.3L1.9,54.951V48.238H21.414Z" transform="translate(0 -46.336)" fill="#445f9b"/>
+        </g>
+      </g>
+      <g id="Group_30004" data-name="Group 30004" transform="translate(8.533 48.809)">
+        <g id="Group_30003" data-name="Group 30003" transform="translate(0 0)">
+          <path id="Path_103222" data-name="Path 103222" d="M163.893,92.928a3.125,3.125,0,1,0,3.125,3.125A3.143,3.143,0,0,0,163.893,92.928Z" transform="translate(-160.768 -92.928)" fill="#445f9b"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

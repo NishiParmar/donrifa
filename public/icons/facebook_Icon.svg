@@ -1,0 +1,17 @@
+<svg id="facebookSvg" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="76.785" height="76.785" viewBox="0 0 76.785 76.785">
+  <defs>
+    <filter id="Rectangle_27272" x="0" y="0" width="76.785" height="76.785" filterUnits="userSpaceOnUse">
+      <feOffset dy="3" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feFlood flood-opacity="0.161"/>
+      <feComposite operator="in" in2="blur"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+  </defs>
+  <g id="Group_54388" data-name="Group 54388" transform="translate(9 6)">
+    <g transform="matrix(1, 0, 0, 1, -9, -6)" filter="url(#Rectangle_27272)">
+      <rect id="Rectangle_27272-2" data-name="Rectangle 27272" width="58.785" height="58.785" rx="29.392" transform="translate(9 6)" fill="#fff"/>
+    </g>
+    <path id="facebook" d="M17.223,2h0V6.089H15.179c-.705,0-1.022.828-1.022,1.534v2.556h3.067v4.089H14.156v8.179H10.067V14.268H7V10.179h3.067V6.089A4.089,4.089,0,0,1,14.156,2Z" transform="translate(17.671 17.737)" fill="#5d76ff"/>
+  </g>
+</svg>

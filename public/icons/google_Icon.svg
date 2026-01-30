@@ -1,0 +1,22 @@
+<svg id="googleSvg" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="76.785" height="76.785" viewBox="0 0 76.785 76.785">
+  <defs>
+    <filter id="Rectangle_27272" x="0" y="0" width="76.785" height="76.785" filterUnits="userSpaceOnUse">
+      <feOffset dy="3" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feFlood flood-opacity="0.161"/>
+      <feComposite operator="in" in2="blur"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+  </defs>
+  <g id="Group_54389" data-name="Group 54389" transform="translate(9 6)">
+    <g transform="matrix(1, 0, 0, 1, -9, -6)" filter="url(#Rectangle_27272)">
+      <rect id="Rectangle_27272-2" data-name="Rectangle 27272" width="58.785" height="58.785" rx="29.392" transform="translate(9 6)" fill="#fff"/>
+    </g>
+    <g id="Google__G__Logo" data-name="Google_&quot;G&quot;_Logo" transform="translate(19.737 19.737)">
+      <path id="Path_69765" data-name="Path 69765" d="M9.819,2.077A12.023,12.023,0,0,0,9.642,0H0V3.937H5.522A4.732,4.732,0,0,1,3.478,7.043V9.6H6.773A9.984,9.984,0,0,0,9.819,2.077Z" transform="translate(10.223 8.381)" fill="#4285f4"/>
+      <path id="Path_69766" data-name="Path 69766" d="M9.135,8.264A9.786,9.786,0,0,0,15.912,5.8L12.617,3.242a6.116,6.116,0,0,1-3.478.977A6.12,6.12,0,0,1,3.4,0H0V2.633A10.224,10.224,0,0,0,9.135,8.264Z" transform="translate(1.087 12.182)" fill="#34a853"/>
+      <path id="Path_69767" data-name="Path 69767" d="M4.483,6.547a6.123,6.123,0,0,1,0-3.914V0h-3.4a10.231,10.231,0,0,0,0,9.18Z" transform="translate(0 5.635)" fill="#fbbc04"/>
+      <path id="Path_69768" data-name="Path 69768" d="M9.135,4.046a5.555,5.555,0,0,1,3.922,1.533h0L15.976,2.66A9.825,9.825,0,0,0,9.135,0,10.221,10.221,0,0,0,0,5.635L3.4,8.268A6.115,6.115,0,0,1,9.135,4.046Z" transform="translate(1.087 0)" fill="#ea4335"/>
+    </g>
+  </g>
+</svg>

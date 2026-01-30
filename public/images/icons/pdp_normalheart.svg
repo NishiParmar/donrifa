@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="77.65" height="78.734" viewBox="0 0 77.65 78.734">
+  <defs>
+    <filter id="Path_127964" x="0" y="0" width="77.65" height="78.734" filterUnits="userSpaceOnUse">
+      <feOffset dy="1" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feFlood flood-opacity="0.161"/>
+      <feComposite operator="in" in2="blur"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+  </defs>
+  <g id="Group_54778" data-name="Group 54778" transform="translate(-14321 19037)">
+    <g transform="matrix(1, 0, 0, 1, 14321, -19037)" filter="url(#Path_127964)">
+      <path id="Path_127964-2" data-name="Path 127964" d="M29.825,60.734c16.472,0,29.825-13.6,29.825-30.367S46.3,0,29.825,0,0,13.6,0,30.367,13.353,60.734,29.825,60.734Z" transform="translate(9 8)" fill="#fff" opacity="0.98"/>
+    </g>
+    <path id="Path_127965" data-name="Path 127965" d="M28.944,6.575A8.38,8.38,0,0,0,22.991,4.1h0a8.441,8.441,0,0,0-5.648,2.2A8.38,8.38,0,0,0,3.3,12.512,8.059,8.059,0,0,0,5.727,18.42l11.066,11.1a.778.778,0,0,0,.55.229.748.748,0,0,0,.534-.229L28.959,18.435a7.464,7.464,0,0,0,2.458-5.922,8.334,8.334,0,0,0-2.473-5.938ZM27.86,17.366,17.328,27.9,7.086,17.687l-.244-.259a6.533,6.533,0,0,1-2.03-4.885A6.869,6.869,0,0,1,16.58,7.628l.259.275a.733.733,0,0,0,.55.244.84.84,0,0,0,.55-.229l.168-.275a6.854,6.854,0,0,1,4.869-2.015h0a6.884,6.884,0,0,1,6.884,6.884,5.984,5.984,0,0,1-2,4.854Z" transform="translate(14342.701 -19015.096)"/>
+  </g>
+</svg>

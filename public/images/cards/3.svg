@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="46.4" height="29" viewBox="0 0 46.4 29">
+  <g id="Group_57162" data-name="Group 57162" transform="translate(-1787 -8003)">
+    <g id="master-card" transform="translate(1787 8003)">
+      <path id="Path_10" data-name="Path 10" d="M46.4,105.965a2.624,2.624,0,0,1-2.743,2.486H2.743A2.624,2.624,0,0,1,0,105.965V81.937a2.624,2.624,0,0,1,2.743-2.486H43.657A2.624,2.624,0,0,1,46.4,81.937v24.028Z" transform="translate(0 -79.451)" fill="#e7e8e3"/>
+      <path id="Path_11" data-name="Path 11" d="M1.95,105.965V81.937a2.624,2.624,0,0,1,2.743-2.486H2.743A2.624,2.624,0,0,0,0,81.937v24.028a2.624,2.624,0,0,0,2.743,2.486h1.95A2.624,2.624,0,0,1,1.95,105.965Z" transform="translate(0 -79.451)" fill="#202121" opacity="0.15"/>
+    </g>
+    <text id="Cash_On_delivery" data-name="Cash On
+delivery" transform="translate(1803.049 8016)" font-size="6" font-family="Roboto-Medium, Roboto" font-weight="500"><tspan x="0" y="0">CASH ON</tspan><tspan x="0" y="7">DELIVERY</tspan></text>
+    <path id="Path_128055" data-name="Path 128055" d="M197.353,101.533h1.519l-2.516-5.359h.845a2.96,2.96,0,0,0,2.8-2.731h1.277l.547-.868h-1.878a2.586,2.586,0,0,0-.619-1.41h1.95l.547-.868h-6.7l-.476.868h2.3a2.029,2.029,0,0,1,1.712,1.41h-3.533l-.476.868h4.081a2.178,2.178,0,0,1-2.008,1.929h-1.906v.8" transform="translate(1598.402 7921.704)"/>
+  </g>
+</svg>

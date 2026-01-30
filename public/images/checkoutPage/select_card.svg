@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="21.231" height="27.038" viewBox="0 0 21.231 27.038">
+  <g id="Group_54501" data-name="Group 54501" transform="translate(4940.755 199)">
+    <path id="Path_127877" data-name="Path 127877" d="M23.314,27.937ZM18.56,21.328a8.928,8.928,0,0,1,5.433-2.195,7.957,7.957,0,0,1,5.192,2.179l.736-.863A9.053,9.053,0,0,0,23.99,18a10.028,10.028,0,0,0-6.13,2.435Zm-2.253-3.416q3.878-3.267,7.662-3.26c2.524.009,5.012,1.113,7.481,3.254l.743-.856q-4.06-3.523-8.221-3.532c-2.765-.01-5.568,1.144-8.4,3.526Zm-2.323-3.407c3.514-3.019,6.9-4.475,10.194-4.437s6.449,1.564,9.526,4.423l.772-.831c-3.317-3.081-6.748-4.685-10.285-4.725s-7.18,1.474-10.946,4.711Z" transform="translate(-4954 -207.934)" fill="#9ca2c6"/>
+    <g id="Ellipse_886" data-name="Ellipse 886" transform="translate(-4936.755 -185)" fill="none" stroke="#9ca2c6" stroke-width="1">
+      <circle cx="6.519" cy="6.519" r="6.519" stroke="none"/>
+      <circle cx="6.519" cy="6.519" r="6.019" fill="none"/>
+    </g>
+    <g id="Group_54500" data-name="Group 54500" transform="translate(-4931.755 -182)">
+      <g id="Group_54499" data-name="Group 54499" transform="translate(0 0)">
+        <path id="Path_127876" data-name="Path 127876" d="M231.481,81.3l-2.264-2.965V77.9h1.328a1.235,1.235,0,1,0,0-2.47H229V75h1.545a1.668,1.668,0,1,1,0,3.336h-.782l2.063,2.7Z" transform="translate(-229 -75)" fill="#9ca2c6"/>
+        <rect id="Rectangle_25125" data-name="Rectangle 25125" width="4.094" height="0.431" transform="translate(0 1.508)" fill="#9ca2c6"/>
+        <rect id="Rectangle_25126" data-name="Rectangle 25126" width="4.094" height="0.431" fill="#9ca2c6"/>
+      </g>
+    </g>
+  </g>
+</svg>

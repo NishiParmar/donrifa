@@ -1,0 +1,557 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="196.859" height="214.436" viewBox="0 0 196.859 214.436">
+  <defs>
+    <clipPath id="clip-path">
+      <path id="Path_183031" data-name="Path 183031" d="M330.126,59.144a23.786,23.786,0,0,0,9.064,2.33,28.686,28.686,0,0,1,1.645-5.927,16.918,16.918,0,0,1-4.91-.57,36.8,36.8,0,0,1-4.154-1.193Z" transform="translate(-330.126 -53.784)" fill="none"/>
+    </clipPath>
+    <linearGradient id="linear-gradient" x1="-37.787" y1="53.812" x2="-37.672" y2="53.812" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#d87c00"/>
+      <stop offset="0.172" stop-color="#da8002"/>
+      <stop offset="0.366" stop-color="#e38e0b"/>
+      <stop offset="0.568" stop-color="#f1a418"/>
+      <stop offset="0.718" stop-color="#ffba26"/>
+      <stop offset="0.98" stop-color="#ffc02d"/>
+      <stop offset="1" stop-color="#ffc02d"/>
+    </linearGradient>
+    <clipPath id="clip-path-2">
+      <path id="Path_183032" data-name="Path 183032" d="M328.181,19.832a16.106,16.106,0,0,1,2.671,3.51,35.383,35.383,0,0,1,1.84,3.388l4.178-2.1A22.611,22.611,0,0,0,332.7,17.4a22.237,22.237,0,0,1-4.515,2.432" transform="translate(-328.181 -17.4)" fill="none"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-2" x1="-50.224" y1="72.445" x2="-50.071" y2="72.445" xlink:href="#linear-gradient"/>
+    <clipPath id="clip-path-3">
+      <path id="Path_183039" data-name="Path 183039" d="M313.057,12.226a31.836,31.836,0,0,0,4.714,7.561,13.689,13.689,0,0,1,3.663-1.918,22.633,22.633,0,0,1-2.861-3.74c-1.256-1.921-2.108-3.528-2.108-3.528Z" transform="translate(-313.057 -10.601)" fill="none"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-3" x1="-34.438" y1="60.357" x2="-34.328" y2="60.357" xlink:href="#linear-gradient"/>
+    <clipPath id="clip-path-4">
+      <path id="Path_183049" data-name="Path 183049" d="M292.4,20.181c1.338,1.055,3,4.214,3,4.214a26.31,26.31,0,0,1,4.015-4.027c2.1-1.8,3.9-3.075,3.9-3.075l-2.6-3.946a37.061,37.061,0,0,0-8.314,6.834" transform="translate(-292.397 -13.347)" fill="none"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-4" x1="-26.121" y1="40.454" x2="-26.031" y2="40.454" xlink:href="#linear-gradient"/>
+    <clipPath id="clip-path-5">
+      <path id="Path_183069" data-name="Path 183069" d="M323.032,17.084a15.338,15.338,0,0,1-2.429,6.287l3.484,1.792s3.31-4.859,3.767-13.986a37,37,0,0,0-4.8-2.16s.9,2.66-.025,8.067" transform="translate(-320.603 -9.017)" fill="none"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-5" x1="-34.067" y1="37.478" x2="-33.959" y2="37.478" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#0091e5"/>
+      <stop offset="0.283" stop-color="#008ce1"/>
+      <stop offset="0.599" stop-color="#007ed8"/>
+      <stop offset="0.93" stop-color="#0068c8"/>
+      <stop offset="1" stop-color="#0063c4"/>
+    </linearGradient>
+    <clipPath id="clip-path-6">
+      <path id="Path_183075" data-name="Path 183075" d="M300.956,23.011a16.629,16.629,0,0,1,3.132,3.27,36.542,36.542,0,0,1,2.269,3.241l4.018-2.623a23.226,23.226,0,0,0-5.1-6.89,22.927,22.927,0,0,1-4.321,3" transform="translate(-300.956 -20.01)" fill="none"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-6" x1="-41.667" y1="66.938" x2="-41.528" y2="66.938" xlink:href="#linear-gradient-5"/>
+    <clipPath id="clip-path-7">
+      <path id="Path_183083" data-name="Path 183083" d="M301.23,64.59a30.221,30.221,0,0,0,7.435,5.01,15.37,15.37,0,0,1,2.694-3.485,21.476,21.476,0,0,1-4.174-2.237c-1.943-1.245-3.381-2.38-3.381-2.38Z" transform="translate(-301.23 -61.497)" fill="none"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-7" x1="-28.473" y1="45.724" x2="-28.377" y2="45.724" xlink:href="#linear-gradient"/>
+    <clipPath id="clip-path-8">
+      <path id="Path_183084" data-name="Path 183084" d="M310.221,56.47l-.294,4.163a30.819,30.819,0,0,1,3.424.355,14.4,14.4,0,0,1,3.808,1,19.905,19.905,0,0,1,.454-4.553,22.874,22.874,0,0,0-6.373-1,9.56,9.56,0,0,0-1.019.043" transform="translate(-309.927 -56.427)" fill="none"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-8" x1="-98.038" y1="102.995" x2="-97.722" y2="102.995" xlink:href="#linear-gradient"/>
+    <clipPath id="clip-path-9">
+      <path id="Path_183089" data-name="Path 183089" d="M328.033,52.768A16.023,16.023,0,0,1,330.7,56.28a34.892,34.892,0,0,1,1.84,3.388l4.179-2.1a22.656,22.656,0,0,0-4.178-7.233,22.355,22.355,0,0,1-4.513,2.429" transform="translate(-328.033 -50.339)" fill="none"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-9" x1="-50.197" y1="67.536" x2="-50.044" y2="67.536" xlink:href="#linear-gradient-5"/>
+    <clipPath id="clip-path-10">
+      <path id="Path_183096" data-name="Path 183096" d="M335.033,30.509a2.085,2.085,0,0,0-1.476.362l-1.79,2.05a.268.268,0,0,0,.275.434c3.367-.917,6.086.92,8.651,2.757,2.17,1.553,4.228,3.107,6.472,2.994a2.918,2.918,0,0,0,1.824-1.229l1.643-1.785c-2.942,2.5-5.665.124-8.657-2.258-2.088-1.663-4.307-3.327-6.82-3.327l-.122,0" transform="translate(-331.698 -30.507)" fill="none"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-10" x1="-40.977" y1="40.862" x2="-40.854" y2="40.862" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#0091e5"/>
+      <stop offset="0.196" stop-color="#008ce1"/>
+      <stop offset="0.415" stop-color="#007ed8"/>
+      <stop offset="0.633" stop-color="#006ac9"/>
+      <stop offset="1" stop-color="#0063c4"/>
+    </linearGradient>
+    <clipPath id="clip-path-11">
+      <path id="Path_183097" data-name="Path 183097" d="M342.823,21.029a2.818,2.818,0,0,0-.312.063,5.8,5.8,0,0,0-3.256,2.414,6.609,6.609,0,0,0-.637,1.318,9.548,9.548,0,0,1,7.308-1.146V21.2a9.506,9.506,0,0,0-2.061-.24,8.021,8.021,0,0,0-1.042.068" transform="translate(-338.618 -20.961)" fill="none"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-11" x1="-156.886" y1="118.197" x2="-156.424" y2="118.197" xlink:href="#linear-gradient-10"/>
+    <clipPath id="clip-path-12">
+      <path id="Path_183098" data-name="Path 183098" d="M340.426,22.27a5.828,5.828,0,0,0-2.011,4.418c-1.123,7.993,7.159,12.894,4.328,19.565a3.171,3.171,0,0,0,.637-.526c.522-.531,2.2-2.423,2.2-2.423a2.159,2.159,0,0,0,.316-1.67c-.143-4.014-3.733-7.683-4.658-12.612-.35-1.86-.935-3.914-.289-6.115a3.47,3.47,0,0,1,1.247-1.77,4.449,4.449,0,0,0-1.774,1.134" transform="translate(-338.309 -21.136)" fill="none"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-12" x1="-24.294" y1="37.237" x2="-24.221" y2="37.237" xlink:href="#linear-gradient-10"/>
+    <clipPath id="clip-path-13">
+      <path id="Path_183099" data-name="Path 183099" d="M332.367,32.78a5.857,5.857,0,0,0-1.2,2.187c-1.7,8,4.728,14.549,14.02,17.025l2.029-2.407c-5.654-.764-11.837-5.527-13.236-10.912-.994-3.812-1.417-6.12.208-7.963Z" transform="translate(-330.898 -30.71)" fill="none"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-13" x1="-21.199" y1="30.999" x2="-21.134" y2="30.999" xlink:href="#linear-gradient-10"/>
+    <clipPath id="clip-path-14">
+      <path id="Path_183117" data-name="Path 183117" d="M319.02,40.233s.811,1.629,1.64,3.771a22.643,22.643,0,0,1,1.369,4.5,13.7,13.7,0,0,1,3.693-1.855,31.735,31.735,0,0,0-3.392-8.239Z" transform="translate(-319.02 -38.412)" fill="none"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-14" x1="-39.178" y1="50.311" x2="-39.055" y2="50.311" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#c1272d"/>
+      <stop offset="0.489" stop-color="#c1272d"/>
+      <stop offset="0.689" stop-color="#e12815"/>
+      <stop offset="0.866" stop-color="#f72905"/>
+      <stop offset="0.98" stop-color="#ff2a00"/>
+      <stop offset="1" stop-color="#ff2a00"/>
+    </linearGradient>
+    <clipPath id="clip-path-15">
+      <path id="Path_183043" data-name="Path 183043" d="M179.7,31.309a30.329,30.329,0,0,0,7.435,5.01,15.415,15.415,0,0,1,2.7-3.485,21.549,21.549,0,0,1-4.174-2.237c-1.944-1.247-3.383-2.382-3.383-2.382Z" transform="translate(-179.699 -28.215)" fill="none"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-15" x1="-16.889" y1="49.146" x2="-16.794" y2="49.146" xlink:href="#linear-gradient"/>
+    <clipPath id="clip-path-16">
+      <path id="Path_183045" data-name="Path 183045" d="M208.32,7.268a13.649,13.649,0,0,1,.816,3.541,15.355,15.355,0,0,1,3.356-1.378c1.686-.527,3.062-.807,3.062-.807l-.639-3.252a21.467,21.467,0,0,0-6.6,1.9" transform="translate(-208.32 -5.372)" fill="none"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-16" x1="-43.227" y1="110.984" x2="-43.019" y2="110.984" xlink:href="#linear-gradient"/>
+    <clipPath id="clip-path-17">
+      <path id="Path_183047" data-name="Path 183047" d="M203.207,54.7a24.1,24.1,0,0,1-2.75,4.1,14.135,14.135,0,0,1,3.93,1.751,33.6,33.6,0,0,0,4.445-8.223l-3.65-1.464s-.787,1.738-1.975,3.833" transform="translate(-200.457 -50.865)" fill="none"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-17" x1="-22.553" y1="56.445" x2="-22.439" y2="56.445" xlink:href="#linear-gradient"/>
+    <clipPath id="clip-path-18">
+      <path id="Path_183053" data-name="Path 183053" d="M231.053,33.768a14.354,14.354,0,0,1,1.953,3.419,31.6,31.6,0,0,1,1.232,3.213l3.941-1.367a20.2,20.2,0,0,0-2.849-6.888,19.9,19.9,0,0,1-4.278,1.623" transform="translate(-231.053 -32.145)" fill="none"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-18" x1="-45.307" y1="85.267" x2="-45.11" y2="85.267" xlink:href="#linear-gradient"/>
+    <clipPath id="clip-path-19">
+      <path id="Path_183059" data-name="Path 183059" d="M202.394,10.039c-1.688.529-3.066.807-3.066.807l.64,3.254a21.523,21.523,0,0,0,6.6-1.9,13.715,13.715,0,0,1-.818-3.539,15.264,15.264,0,0,1-3.353,1.376" transform="translate(-199.328 -8.663)" fill="none"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-19" x1="-41.349" y1="110.242" x2="-41.141" y2="110.242" xlink:href="#linear-gradient-5"/>
+    <clipPath id="clip-path-20">
+      <path id="Path_183067" data-name="Path 183067" d="M244.265,22.05a31.7,31.7,0,0,1-2.009,2.795l3.306,2.545a20.183,20.183,0,0,0,4.194-6.16,19.941,19.941,0,0,1-3.7-2.687,14.293,14.293,0,0,1-1.788,3.507" transform="translate(-242.256 -18.543)" fill="#ff2a00"/>
+    </clipPath>
+    <clipPath id="clip-path-21">
+      <path id="Path_183071" data-name="Path 183071" d="M183.019,15.471c-1.629,1.758-3.048,3.019-3.048,3.019l2.691,3.189A31.372,31.372,0,0,0,189.128,15a16.03,16.03,0,0,1-3.067-3.385,22.365,22.365,0,0,1-3.042,3.858" transform="translate(-179.971 -11.613)" fill="none"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-20" x1="-17.482" y1="44.843" x2="-17.383" y2="44.843" xlink:href="#linear-gradient-5"/>
+    <clipPath id="clip-path-22">
+      <path id="Path_183073" data-name="Path 183073" d="M223.452,19.675c-.129,2.292-.4,4.093-.4,4.093l3.71.712a31.748,31.748,0,0,0,.689-8.883,13.7,13.7,0,0,1-4.086-.628,22.713,22.713,0,0,1,.086,4.705" transform="translate(-223.054 -14.97)" fill="none"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-21" x1="-52.279" y1="73.641" x2="-52.044" y2="73.641" xlink:href="#linear-gradient-5"/>
+    <clipPath id="clip-path-23">
+      <path id="Path_183080" data-name="Path 183080" d="M239.19,13.963a13.712,13.712,0,0,1,3.7,1.857,22.635,22.635,0,0,1,1.369-4.5c.829-2.142,1.638-3.771,1.638-3.771l-3.31-1.821a31.852,31.852,0,0,0-3.392,8.239" transform="translate(-239.19 -5.724)" fill="none"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-22" x1="-29.305" y1="53.837" x2="-29.181" y2="53.837" xlink:href="#linear-gradient-5"/>
+    <clipPath id="clip-path-24">
+      <path id="Path_183081" data-name="Path 183081" d="M180.823,22.342l-.3,4.16a31.841,31.841,0,0,1,3.423.355,14.493,14.493,0,0,1,3.81,1,19.916,19.916,0,0,1,.454-4.553,22.854,22.854,0,0,0-6.366-1,9.279,9.279,0,0,0-1.024.045" transform="translate(-180.527 -22.297)" fill="none"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-23" x1="-57.198" y1="110.87" x2="-56.882" y2="110.87" xlink:href="#linear-gradient"/>
+    <clipPath id="clip-path-25">
+      <path id="Path_183086" data-name="Path 183086" d="M176.32,68.732a31.933,31.933,0,0,0,5.292,7.17l2.77-2.572s-1.182-1.385-2.506-3.259a22.648,22.648,0,0,1-2.423-4.036,13.692,13.692,0,0,1-3.132,2.7" transform="translate(-176.32 -66.034)" fill="none"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-24" x1="-18.345" y1="41.941" x2="-18.24" y2="41.941" xlink:href="#linear-gradient-5"/>
+    <clipPath id="clip-path-26">
+      <path id="Path_183093" data-name="Path 183093" d="M216.412,7.131a31.842,31.842,0,0,0,1.482,8.786,13.713,13.713,0,0,1,4.117-.38,22.71,22.71,0,0,1-1.222-4.545c-.429-2.255-.6-4.067-.6-4.067Z" transform="translate(-216.412 -6.925)" fill="none"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-25" x1="-54.068" y1="96.458" x2="-53.818" y2="96.458" xlink:href="#linear-gradient-5"/>
+    <clipPath id="clip-path-27">
+      <path id="Path_183094" data-name="Path 183094" d="M205.223,32.124a22.313,22.313,0,0,1,4.641,2.176,16.215,16.215,0,0,1,1.227-4.239,35.277,35.277,0,0,1,1.622-3.5l-4.174-2.106a22.629,22.629,0,0,0-3.315,7.665" transform="translate(-205.223 -24.459)" fill="none"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-26" x1="-29.823" y1="75.271" x2="-29.677" y2="75.271" xlink:href="#linear-gradient"/>
+    <clipPath id="clip-path-28">
+      <path id="Path_183100" data-name="Path 183100" d="M176.029,54.66l1.889,3.066a8.915,8.915,0,0,0,5.125-7.136s.091-2.61-.608-3.335a4.8,4.8,0,0,0-1.523-.931c1.24,2.178-1.078,6.971-4.883,8.336" transform="translate(-176.029 -46.324)" fill="none"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-27" x1="-23.312" y1="66.03" x2="-23.178" y2="66.03" xlink:href="#linear-gradient-10"/>
+    <clipPath id="clip-path-29">
+      <path id="Path_183101" data-name="Path 183101" d="M174.376,31.717c-3.211,1.652-6.59,3.306-9.993,1.754-.258-.118-.416,1.168-.278,1.419l1.419,2.549c.219.393.827.518,1.491.63,2.755.463,5.609-1.1,8.314-2.66,3.74-2.16,7.195-4.321,9.713-1.119l-1.326-2.23c-.391-.7-.985-2.468-1.772-2.624a5,5,0,0,0-.967-.093c-2.077,0-4.294,1.187-6.6,2.375" transform="translate(-164.053 -29.342)" fill="none"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-28" x1="-13.183" y1="68.355" x2="-13.102" y2="68.355" xlink:href="#linear-gradient-10"/>
+    <clipPath id="clip-path-30">
+      <path id="Path_183102" data-name="Path 183102" d="M169.684,44.745a7.293,7.293,0,0,0,3.225,3.663,2.936,2.936,0,0,0,.319.118,11.077,11.077,0,0,0,5.979-.307c2.68-.667,5.143-1.333,7.579,1.218a8.335,8.335,0,0,1,1.58,3.643,8.928,8.928,0,0,0-1.1-5.107c-2.264-4.025-5.232-3.469-8.522-2.915-2.972.5-6.206,1-9.419-1.873a7.221,7.221,0,0,0,.362,1.559" transform="translate(-169.322 -43.186)" fill="none"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-29" x1="-23.485" y1="39.854" x2="-23.348" y2="39.854" xlink:href="#linear-gradient-10"/>
+    <clipPath id="clip-path-31">
+      <path id="Path_183103" data-name="Path 183103" d="M169.078,50.519a9.317,9.317,0,0,0,1.55,6.169,4.312,4.312,0,0,0,1.625,1.53,3.573,3.573,0,0,1-.9-2.154c-.158-2.54.963-4.727,1.788-6.736,2.185-5.32,6.91-8.831,8.036-13.258a2.468,2.468,0,0,0,.066-1.9s-1.349-2.666-1.778-3.333c-.307-.477-.6-.978-.6-.978,1.406,7.833-9.042,11.629-9.782,20.663" transform="translate(-169.042 -29.856)" fill="none"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-30" x1="-9.517" y1="33.903" x2="-9.459" y2="33.903" xlink:href="#linear-gradient-10"/>
+    <clipPath id="clip-path-32">
+      <path id="Path_183104" data-name="Path 183104" d="M163.6,37.97a9.725,9.725,0,0,0,.836,3.306l1.449,2.578c-1.29-2.3-.592-5.27,1.394-9.344,2.8-5.754,11.3-8.951,17.532-8.921l-2.1-4.328C172.181,22.57,163.726,28.836,163.6,37.97" transform="translate(-163.599 -21.261)" fill="none"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-31" x1="-9.691" y1="28.597" x2="-9.631" y2="28.597" xlink:href="#linear-gradient-10"/>
+    <clipPath id="clip-path-33">
+      <path id="Path_183111" data-name="Path 183111" d="M211.722,14.121a25.292,25.292,0,0,0,2.283,9.069L219,21.619a39.514,39.514,0,0,1-1.162-4.158,18.036,18.036,0,0,1-.59-4.906,25.1,25.1,0,0,1-5.525,1.566" transform="translate(-211.722 -12.555)" fill="none"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-32" x1="-35.827" y1="70.255" x2="-35.657" y2="70.255" xlink:href="#linear-gradient-14"/>
+    <clipPath id="clip-path-34">
+      <path id="Path_183112" data-name="Path 183112" d="M187.311,45.009a25.34,25.34,0,0,0,5.258,7.735,25.045,25.045,0,0,1,4.841-3.085,18.131,18.131,0,0,1-3.272-3.7,40.138,40.138,0,0,1-2.335-3.632Z" transform="translate(-187.311 -42.324)" fill="none"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-33" x1="-24.235" y1="59.382" x2="-24.105" y2="59.382" xlink:href="#linear-gradient-14"/>
+    <clipPath id="clip-path-35">
+      <path id="Path_183113" data-name="Path 183113" d="M171.6,95.052a15.365,15.365,0,0,1,4.212.384,33.872,33.872,0,0,1,3.588.893l1.22-4.312a21.681,21.681,0,0,0-7.816-1.729,21.412,21.412,0,0,1-1.2,4.764" transform="translate(-171.595 -90.288)" fill="none"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-34" x1="-35.628" y1="70.635" x2="-35.42" y2="70.635" xlink:href="#linear-gradient-14"/>
+    <radialGradient id="radial-gradient" cx="0.5" cy="0.5" r="0.5" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#2f2f2f"/>
+      <stop offset="1" stop-color="#3eb2fd" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="linear-gradient-35" x1="0.5" y1="0.88" x2="0.5" y2="-5.105" gradientUnits="objectBoundingBox">
+      <stop offset="0"/>
+      <stop offset="0.084" stop-color="#35181d"/>
+      <stop offset="0.169" stop-color="#642e36"/>
+      <stop offset="0.26" stop-color="#8d424d"/>
+      <stop offset="0.355" stop-color="#b05260"/>
+      <stop offset="0.455" stop-color="#cd5f6f"/>
+      <stop offset="0.561" stop-color="#e36a7b"/>
+      <stop offset="0.677" stop-color="#f27184"/>
+      <stop offset="0.811" stop-color="#fc7589"/>
+      <stop offset="1" stop-color="#ff778b"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-36" x1="0.5" y1="1" x2="0.5" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset="0.133" stop-color="#fdeee9"/>
+      <stop offset="0.41" stop-color="#f8c5b1"/>
+      <stop offset="0.804" stop-color="#f08357"/>
+      <stop offset="1" stop-color="#ed6129"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-38" x1="0.5" y1="1" x2="0.5" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#ed6129"/>
+      <stop offset="0.196" stop-color="#f08357"/>
+      <stop offset="0.59" stop-color="#f8c5b1"/>
+      <stop offset="0.867" stop-color="#fdeee9"/>
+      <stop offset="1" stop-color="#fff"/>
+    </linearGradient>
+    <clipPath id="clip-path-36">
+      <path id="Path_184410" data-name="Path 184410" d="M14.269.592a38.837,38.837,0,0,1-7.136.586A38.8,38.8,0,0,1,0,.592,38.466,38.466,0,0,1,7.133,0,38.5,38.5,0,0,1,14.269.592Z" fill="none"/>
+    </clipPath>
+  </defs>
+  <g id="Group_137315" data-name="Group 137315" transform="translate(17873.998 16836.377)">
+    <g id="Group_137314" data-name="Group 137314" transform="translate(-17874 -16836.377)" opacity="0.225">
+      <g id="Group_137286" data-name="Group 137286" transform="translate(174.321 101.476)">
+        <g id="Group_135734" data-name="Group 135734" transform="translate(0 0)" clip-path="url(#clip-path)">
+          <path id="Path_183030" data-name="Path 183030" d="M344.367,56.362l-11.825-4.62-3.781,10.4,11.825,4.62Z" transform="translate(-331.21 -55.405)" fill="url(#linear-gradient)"/>
+        </g>
+      </g>
+      <g id="Group_137287" data-name="Group 137287" transform="translate(170.833 36.212)">
+        <g id="Group_135736" data-name="Group 135736" transform="translate(0 0)" clip-path="url(#clip-path-2)">
+          <rect id="Rectangle_29317" data-name="Rectangle 29317" width="11.691" height="12.024" transform="matrix(0.917, -0.399, 0.399, 0.917, -3.415, 1.486)" fill="url(#linear-gradient-2)"/>
+        </g>
+      </g>
+      <g id="Group_137290" data-name="Group 137290" transform="translate(153.946 24.016)">
+        <g id="Group_135744" data-name="Group 135744" transform="translate(0 0)" clip-path="url(#clip-path-3)">
+          <path id="Path_183038" data-name="Path 183038" d="M327.071,19.466l-5.3-10.39-10.888,4.267,5.3,10.39Z" transform="translate(-314.786 -11.812)" fill="url(#linear-gradient-3)"/>
+        </g>
+      </g>
+      <g id="Group_137291" data-name="Group 137291" transform="translate(116.888 28.941)">
+        <g id="Group_135754" data-name="Group 135754" transform="translate(0 0)" clip-path="url(#clip-path-4)">
+          <path id="Path_183048" data-name="Path 183048" d="M297.42,32.158,309.8,23.707l-7.529-13.36L289.891,18.8Z" transform="translate(-294.387 -15.729)" fill="url(#linear-gradient-4)"/>
+        </g>
+      </g>
+      <g id="Group_137296" data-name="Group 137296" transform="translate(161.018 43.301)">
+        <g id="Group_135780" data-name="Group 135780" transform="translate(0 0)" clip-path="url(#clip-path-5)">
+          <path id="Path_183068" data-name="Path 183068" d="M324.073,6.91l-6.116,16.875,10.626,6.831L334.7,13.74Z" transform="translate(-322.703 -10.69)" fill="url(#linear-gradient-5)"/>
+        </g>
+      </g>
+      <g id="Group_137298" data-name="Group 137298" transform="translate(132.24 40.894)">
+        <g id="Group_135788" data-name="Group 135788" transform="translate(0 0)" clip-path="url(#clip-path-6)">
+          <rect id="Rectangle_29326" data-name="Rectangle 29326" width="12.914" height="12.948" transform="matrix(0.866, -0.5, 0.5, 0.866, -4.12, 2.38)" fill="url(#linear-gradient-6)"/>
+        </g>
+      </g>
+      <g id="Group_137301" data-name="Group 137301" transform="translate(152.194 62.623)">
+        <g id="Group_135800" data-name="Group 135800" transform="translate(0 0)" clip-path="url(#clip-path-7)">
+          <path id="Path_183082" data-name="Path 183082" d="M317.631,67.095l-10.049-8.187-8.776,9.2L308.855,76.3Z" transform="translate(-303.154 -63.552)" fill="url(#linear-gradient-7)"/>
+        </g>
+      </g>
+      <g id="Group_137302" data-name="Group 137302" transform="translate(141.101 27.646)">
+        <g id="Group_135802" data-name="Group 135802" transform="translate(0 0)" clip-path="url(#clip-path-8)">
+          <rect id="Rectangle_29331" data-name="Rectangle 29331" width="5.681" height="7.775" transform="translate(-0.09 5.556) rotate(-89.072)" fill="url(#linear-gradient-8)"/>
+        </g>
+      </g>
+      <g id="Group_137304" data-name="Group 137304" transform="translate(170.568 95.297)">
+        <g id="Group_135810" data-name="Group 135810" transform="translate(0 0)" clip-path="url(#clip-path-9)">
+          <rect id="Rectangle_29334" data-name="Rectangle 29334" width="11.692" height="12.023" transform="translate(-3.414 1.486) rotate(-23.523)" fill="url(#linear-gradient-9)"/>
+        </g>
+      </g>
+      <g id="Group_137306" data-name="Group 137306" transform="translate(177.142 59.722)">
+        <g id="Group_135822" data-name="Group 135822" transform="translate(0 0)" clip-path="url(#clip-path-10)">
+          <rect id="Rectangle_29338" data-name="Rectangle 29338" width="14.572" height="20.858" transform="translate(-2.851 7.74) rotate(-70.487)" fill="url(#linear-gradient-10)"/>
+        </g>
+      </g>
+      <g id="Group_137307" data-name="Group 137307" transform="translate(189.553 42.598)">
+        <g id="Group_135824" data-name="Group 135824" transform="translate(0 0)" clip-path="url(#clip-path-11)">
+          <rect id="Rectangle_29339" data-name="Rectangle 29339" width="3.883" height="7.318" transform="translate(-0.01 3.864) rotate(-89.853)" fill="url(#linear-gradient-11)"/>
+        </g>
+      </g>
+      <g id="Group_137308" data-name="Group 137308" transform="translate(189.001 42.912)">
+        <g id="Group_135826" data-name="Group 135826" transform="translate(0 0)" clip-path="url(#clip-path-12)">
+          <rect id="Rectangle_29340" data-name="Rectangle 29340" width="24.61" height="23.151" transform="translate(-13.476 14.136) rotate(-48.608)" fill="url(#linear-gradient-12)"/>
+        </g>
+      </g>
+      <g id="Group_137309" data-name="Group 137309" transform="translate(175.707 60.085)">
+        <g id="Group_135828" data-name="Group 135828" transform="translate(0 0)" clip-path="url(#clip-path-13)">
+          <rect id="Rectangle_29341" data-name="Rectangle 29341" width="27.698" height="27.383" transform="translate(-11.98 11.977) rotate(-48.608)" fill="url(#linear-gradient-13)"/>
+        </g>
+      </g>
+      <g id="Group_137312" data-name="Group 137312" transform="translate(164.642 73.902)">
+        <g id="Group_135854" data-name="Group 135854" transform="translate(0 0)" clip-path="url(#clip-path-14)">
+          <path id="Path_183116" data-name="Path 183116" d="M322.426,53.2l-5.581-10.82L325.77,36.6l5.581,10.82Z" transform="translate(-320.747 -39.852)" fill="url(#linear-gradient-14)"/>
+        </g>
+      </g>
+      <g id="Group_137313" data-name="Group 137313" transform="translate(0.001 0.001)">
+        <g id="Group_135749" data-name="Group 135749" transform="translate(40.588 40.975)">
+          <g id="Group_135748" data-name="Group 135748" transform="translate(0 0)" clip-path="url(#clip-path-15)">
+            <path id="Path_183042" data-name="Path 183042" d="M196.1,33.814l-10.051-8.189-8.778,9.207,10.051,8.189Z" transform="translate(-181.623 -30.271)" fill="url(#linear-gradient-15)"/>
+          </g>
+        </g>
+        <g id="Group_135751" data-name="Group 135751" transform="translate(68.513 0)">
+          <g id="Group_135750" data-name="Group 135750" transform="translate(0 0)" clip-path="url(#clip-path-16)">
+            <path id="Path_183044" data-name="Path 183044" d="M208.8,12.688l7.76-1.431-.868-6.611-7.76,1.431Z" transform="translate(-208.628 -5.949)" fill="url(#linear-gradient-16)"/>
+          </g>
+        </g>
+        <g id="Group_135753" data-name="Group 135753" transform="translate(108.666 10.727)">
+          <g id="Group_135752" data-name="Group 135752" transform="translate(0 0)" clip-path="url(#clip-path-17)">
+            <path id="Path_183046" data-name="Path 183046" d="M198.393,60.408l4.725-10.853,11.054,3.533-4.725,10.853Z" transform="translate(-202.095 -51.905)" fill="url(#linear-gradient-17)"/>
+          </g>
+        </g>
+        <g id="Group_135763" data-name="Group 135763" transform="translate(150.268 45.028)">
+          <g id="Group_135762" data-name="Group 135762" transform="translate(0 0)" clip-path="url(#clip-path-18)">
+            <rect id="Rectangle_29322" data-name="Rectangle 29322" width="9.126" height="9.899" transform="matrix(0.961, -0.276, 0.276, 0.961, -2.187, 0.627)" fill="url(#linear-gradient-18)"/>
+          </g>
+        </g>
+        <g id="Group_135769" data-name="Group 135769" transform="translate(52.383 5.903)">
+          <g id="Group_135768" data-name="Group 135768" transform="translate(0 0)" clip-path="url(#clip-path-19)">
+            <path id="Path_183058" data-name="Path 183058" d="M206.7,7.936l-7.762,1.432.868,6.611,7.762-1.432Z" transform="translate(-199.636 -9.24)" fill="url(#linear-gradient-19)"/>
+          </g>
+        </g>
+        <g id="Group_135779" data-name="Group 135779" transform="translate(129.386 23.626)">
+          <g id="Group_135778" data-name="Group 135778" transform="translate(0 0)" clip-path="url(#clip-path-20)">
+            <rect id="Rectangle_29324" data-name="Rectangle 29324" width="11.598" height="11.456" transform="translate(-4.375 5.08) rotate(-49.267)" fill="#ff2a00"/>
+          </g>
+        </g>
+        <g id="Group_135783" data-name="Group 135783" transform="translate(29.368 19.976)">
+          <g id="Group_135782" data-name="Group 135782" transform="translate(0 0)" clip-path="url(#clip-path-21)">
+            <path id="Path_183070" data-name="Path 183070" d="M187.586,8.918l-10.137,8.731,8.07,11,10.137-8.731Z" transform="translate(-181.973 -13.752)" fill="url(#linear-gradient-20)"/>
+          </g>
+        </g>
+        <g id="Group_135785" data-name="Group 135785" transform="translate(94.942 17.217)">
+          <g id="Group_135784" data-name="Group 135784" transform="translate(0 0)" clip-path="url(#clip-path-22)">
+            <path id="Path_183072" data-name="Path 183072" d="M223.912,14.308l-1.693,10.3,5.932,1.588,1.693-10.3Z" transform="translate(-223.717 -15.495)" fill="url(#linear-gradient-21)"/>
+          </g>
+        </g>
+        <g id="Group_135797" data-name="Group 135797" transform="translate(123.887 0.631)">
+          <g id="Group_135796" data-name="Group 135796" transform="translate(0 0)" clip-path="url(#clip-path-23)">
+            <path id="Path_183079" data-name="Path 183079" d="M245.94,20.514l5.582-10.821L242.6,3.91l-5.582,10.821Z" transform="translate(-240.917 -7.164)" fill="url(#linear-gradient-22)"/>
+          </g>
+        </g>
+        <g id="Group_135799" data-name="Group 135799" transform="translate(42.073 30.36)">
+          <g id="Group_135798" data-name="Group 135798" transform="translate(0 0)" clip-path="url(#clip-path-24)">
+            <rect id="Rectangle_29330" data-name="Rectangle 29330" width="5.679" height="7.775" transform="translate(-0.09 5.554) rotate(-89.072)" fill="url(#linear-gradient-23)"/>
+          </g>
+        </g>
+        <g id="Group_135805" data-name="Group 135805" transform="translate(17.18 104.424)">
+          <g id="Group_135804" data-name="Group 135804" transform="translate(0 0)" clip-path="url(#clip-path-25)">
+            <path id="Path_183085" data-name="Path 183085" d="M182.444,63.555l8.382,9.523-8.615,9.239-8.382-9.523Z" transform="translate(-178.297 -68.002)" fill="url(#linear-gradient-24)"/>
+          </g>
+        </g>
+        <g id="Group_135815" data-name="Group 135815" transform="translate(83.027 2.786)">
+          <g id="Group_135814" data-name="Group 135814" transform="translate(0 0)" clip-path="url(#clip-path-26)">
+            <path id="Path_183092" data-name="Path 183092" d="M223.117,16.076l-.743-9.1-6.422-.11.743,9.1Z" transform="translate(-216.776 -6.974)" fill="url(#linear-gradient-25)"/>
+          </g>
+        </g>
+        <g id="Group_135817" data-name="Group 135817" transform="translate(62.957 34.238)">
+          <g id="Group_135816" data-name="Group 135816" transform="translate(0 0)" clip-path="url(#clip-path-27)">
+            <rect id="Rectangle_29335" data-name="Rectangle 29335" width="12.264" height="11.396" transform="matrix(0.498, -0.867, 0.867, 0.498, -4.251, 7.398)" fill="url(#linear-gradient-26)"/>
+          </g>
+        </g>
+        <g id="Group_135831" data-name="Group 135831" transform="translate(22.297 82.24)">
+          <g id="Group_135830" data-name="Group 135830" transform="translate(0 0)" clip-path="url(#clip-path-28)">
+            <rect id="Rectangle_29342" data-name="Rectangle 29342" width="13.41" height="12.395" transform="matrix(0.579, -0.815, 0.815, 0.579, -5.383, 7.578)" fill="url(#linear-gradient-27)"/>
+          </g>
+        </g>
+        <g id="Group_135833" data-name="Group 135833" transform="translate(0.815 51.778)">
+          <g id="Group_135832" data-name="Group 135832" transform="translate(0 0)" clip-path="url(#clip-path-29)">
+            <rect id="Rectangle_29343" data-name="Rectangle 29343" width="22.271" height="12.434" transform="matrix(0.987, -0.16, 0.16, 0.987, -1.534, 0.234)" fill="url(#linear-gradient-28)"/>
+          </g>
+        </g>
+        <g id="Group_135835" data-name="Group 135835" transform="translate(10.266 76.611)">
+          <g id="Group_135834" data-name="Group 135834" transform="translate(0 0)" clip-path="url(#clip-path-30)">
+            <rect id="Rectangle_29344" data-name="Rectangle 29344" width="13.068" height="20.8" transform="translate(-1.668 9.605) rotate(-80.145)" fill="url(#linear-gradient-29)"/>
+          </g>
+        </g>
+        <g id="Group_135837" data-name="Group 135837" transform="translate(9.763 52.7)">
+          <g id="Group_135836" data-name="Group 135836" transform="translate(0 0)" clip-path="url(#clip-path-31)">
+            <rect id="Rectangle_29345" data-name="Rectangle 29345" width="30.894" height="24.945" transform="translate(-12.227 21.48) rotate(-60.49)" fill="url(#linear-gradient-30)"/>
+          </g>
+        </g>
+        <g id="Group_135839" data-name="Group 135839" transform="translate(0 37.282)">
+          <g id="Group_135838" data-name="Group 135838" transform="translate(0 0)" clip-path="url(#clip-path-32)">
+            <rect id="Rectangle_29346" data-name="Rectangle 29346" width="29.836" height="30.303" transform="translate(-9.996 6.014) rotate(-31.059)" fill="url(#linear-gradient-31)"/>
+          </g>
+        </g>
+        <g id="Group_135847" data-name="Group 135847" transform="translate(74.615 12.885)">
+          <g id="Group_135846" data-name="Group 135846" transform="translate(0 0)" clip-path="url(#clip-path-33)">
+            <rect id="Rectangle_29347" data-name="Rectangle 29347" width="10.555" height="12.516" transform="matrix(0.936, -0.352, 0.352, 0.936, -3.503, 1.317)" fill="url(#linear-gradient-32)"/>
+          </g>
+        </g>
+        <g id="Group_135849" data-name="Group 135849" transform="translate(27.9 61.893)">
+          <g id="Group_135848" data-name="Group 135848" transform="translate(0 0)" clip-path="url(#clip-path-34)">
+            <rect id="Rectangle_29348" data-name="Rectangle 29348" width="13.788" height="13.923" transform="translate(-4.292 2.256) rotate(-27.733)" fill="url(#linear-gradient-33)"/>
+          </g>
+        </g>
+        <g id="Group_135851" data-name="Group 135851" transform="translate(5.255 98.382)">
+          <g id="Group_135850" data-name="Group 135850" transform="translate(0 0)" clip-path="url(#clip-path-35)">
+            <rect id="Rectangle_29349" data-name="Rectangle 29349" width="8.645" height="10.493" transform="translate(-1.857 5.403) rotate(-71.035)" fill="url(#linear-gradient-34)"/>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g id="Group_137281" data-name="Group 137281" transform="translate(-17869.611 -16796.854)">
+      <g id="Group_26441" data-name="Group 26441" transform="translate(0)">
+        <ellipse id="Ellipse_348" data-name="Ellipse 348" cx="94.148" cy="7.247" rx="94.148" ry="7.247" transform="translate(0 160.417)" opacity="0.15" fill="url(#radial-gradient)"/>
+        <g id="Group_137333" data-name="Group 137333" transform="translate(17227.113 17969)">
+          <g id="Group_137322" data-name="Group 137322" transform="translate(-17209.029 -17957)">
+            <g id="Group_137318" data-name="Group 137318" transform="translate(0 0)">
+              <path id="Path_184321" data-name="Path 184321" d="M57.8,170.724s94.636-14.612,88.21-28.536-12.852-16.218-12.852-16.218L74.1,139.282,57.8,169.73Z" transform="translate(-18.099 -34.049)" fill="#332e20"/>
+              <path id="Path_184322" data-name="Path 184322" d="M23.5,90.875A91.965,91.965,0,0,0,59.189,98.6c19.547,0,75.395-3.06,75.395-3.06s17.047,2.914,33.924-9.253L157.229,70.45,35.587,74.58S26.406,81.464,23.5,90.875Z" transform="translate(-23.5 -42.791)" fill="#332e20"/>
+              <path id="Path_184323" data-name="Path 184323" d="M67.619,46.554s25.668,5.853,43.378.919l.8,15.875s-30.984,9.1-31.6,8.569-9.488-15.531-9.488-15.531Z" transform="translate(-16.553 -46.554)" fill="#f6cb02"/>
+              <path id="Path_184324" data-name="Path 184324" d="M157.72,78.919c.841-2.233,6.388,7.126,8.365,10.58a14.328,14.328,0,0,1,2.423.552S159.6,73.063,151.8,68.7c-3.643-2.036-29.033-15.034-29.033-15.034a32.074,32.074,0,0,0-4.821-6.2c-8.033,13.334-17.672,11.82-17.672,11.82s-1.262,8.033-3.673,6.77-2.754-7-2.754-7c-10.558.345-19.28-12.509-19.28-12.509a50.136,50.136,0,0,0-3.1,11.132L37.844,73.063A44.949,44.949,0,0,0,23.5,94.637c.453-.13.894-.238,1.338-.353a24.492,24.492,0,0,1,5.317-9.4c3.284-3.536,1.75,3.981.7,8.236,18.456-2.32,28.335,8.174,28.335,8.174-2.639-.8.574,4.705.574,4.705a313.812,313.812,0,0,0,3.442,77.23l41.312-18.246c41.313-18.246,46.9-10.29,46.9-10.29s-18.023-48.044-16.072-52.176.115-3.213.115-3.213c11.4-7.064,17.989-9.681,24.143-10.051C158.681,86.558,156.953,80.957,157.72,78.919Z" transform="translate(-23.5 -46.554)" fill="#f6cb02"/>
+              <path id="Path_184326" data-name="Path 184326" d="M35.893,77.117s.212-.144.613-.407c3.558-2.333,22.048-14.028,40.623-17.684,20.67-4.067,12.8,7.631,12.8,7.631l13.78-1.035,11.32-10.448s25.427,7.713,35.762,18.76-21.682,24.844-21.682,24.844L53.342,97.119Z" transform="translate(-21.549 -45.197)" fill="url(#linear-gradient-35)" style="mix-blend-mode: color-dodge;isolation: isolate"/>
+              <path id="Path_184338" data-name="Path 184338" d="M90.132,74.21c11.762-.229,23.467-14.688,26.108-20.541a32.074,32.074,0,0,0-4.821-6.2c-8.033,13.334-17.672,11.82-17.672,11.82s-1.262,8.033-3.673,6.77-2.754-7-2.754-7c-10.558.345-19.28-12.509-19.28-12.509a50.136,50.136,0,0,0-3.1,11.132S78.37,74.441,90.132,74.21Z" transform="translate(-16.974 -46.554)" fill="#332e20"/>
+              <path id="Path_184339" data-name="Path 184339" d="M24.838,89.24a25.044,25.044,0,0,1,3.96-7.77,5.481,5.481,0,0,1-.213-2.891A40.256,40.256,0,0,0,23.5,89.595C23.953,89.465,24.394,89.356,24.838,89.24Z" transform="translate(-23.5 -41.511)" opacity="0.36" fill="url(#linear-gradient-36)" style="mix-blend-mode: multiply;isolation: isolate"/>
+              <path id="Path_184341" data-name="Path 184341" d="M142.02,76.756a92.009,92.009,0,0,1,5.484,8.628,14.329,14.329,0,0,1,2.423.552A106.985,106.985,0,0,0,141.5,72.693,8.84,8.84,0,0,1,142.02,76.756Z" transform="translate(-4.919 -42.438)" opacity="0.36" fill="url(#linear-gradient-36)" style="mix-blend-mode: multiply;isolation: isolate"/>
+              <path id="Path_184343" data-name="Path 184343" d="M90.132,74.21c11.762-.229,23.467-14.688,26.108-20.541a32.074,32.074,0,0,0-4.821-6.2c-.06.1-.122.191-.182.289-1.727,9.557-6.452,23.63-19.324,23.914C72.391,72.11,68.04,46.554,68.04,46.554a50.136,50.136,0,0,0-3.1,11.132S78.37,74.441,90.132,74.21Z" transform="translate(-16.974 -46.554)" opacity="0.36" fill="url(#linear-gradient-38)" style="mix-blend-mode: multiply;isolation: isolate"/>
+              <g id="Group_137331" data-name="Group 137331" transform="translate(50.286 43.631) rotate(-3)">
+                <g id="Group_136677" data-name="Group 136677" transform="translate(0 16.188)">
+                  <path id="Path_183589" data-name="Path 183589" d="M6.508,3.724a3.69,3.69,0,0,1-.135,1.008,3.6,3.6,0,0,1-.385.889A3.7,3.7,0,0,1,4.621,6.938a3.869,3.869,0,0,1-.912.362,4.014,4.014,0,0,1-1.015.127H.23a.317.317,0,0,1-.16-.04A.18.18,0,0,1,0,7.218V.235A.248.248,0,0,1,.057.065.22.22,0,0,1,.23,0H2.694A3.9,3.9,0,0,1,3.706.13a3.836,3.836,0,0,1,.91.37,3.894,3.894,0,0,1,.772.575,3.563,3.563,0,0,1,.6.75,3.768,3.768,0,0,1,.385.9,3.629,3.629,0,0,1,.137,1M1.934,1.794V5.638h.42q.115,0,.225-.008l.22-.018a2,2,0,0,0,.7-.183,1.934,1.934,0,0,0,.567-.4,1.8,1.8,0,0,0,.38-.582,1.907,1.907,0,0,0,.138-.73,1.873,1.873,0,0,0-.157-.772,1.9,1.9,0,0,0-1.06-1.01,2.092,2.092,0,0,0-.772-.143Z" transform="translate(0 0.105)" fill="#fff"/>
+                  <path id="Path_183590" data-name="Path 183590" d="M0,3.829A3.794,3.794,0,0,1,.52,1.9a3.869,3.869,0,0,1,.6-.777,3.745,3.745,0,0,1,.773-.6A3.925,3.925,0,0,1,2.8.138a3.821,3.821,0,0,1,2.033,0,3.912,3.912,0,0,1,.915.385,3.8,3.8,0,0,1,.775.6,3.756,3.756,0,0,1,.6.777,3.965,3.965,0,0,1,.385.914,3.83,3.83,0,0,1,0,2.035,3.863,3.863,0,0,1-.385.909,3.75,3.75,0,0,1-.6.77,3.9,3.9,0,0,1-.775.6,3.764,3.764,0,0,1-.915.385,3.815,3.815,0,0,1-3.719-.982,3.863,3.863,0,0,1-.6-.77,3.726,3.726,0,0,1-.385-.909A3.793,3.793,0,0,1,0,3.829m1.934-.005a2.122,2.122,0,0,0,.14.775,1.915,1.915,0,0,0,.392.627,1.83,1.83,0,0,0,.6.42,1.851,1.851,0,0,0,.759.153,1.869,1.869,0,0,0,.761-.153,1.823,1.823,0,0,0,.6-.42A1.917,1.917,0,0,0,5.573,4.6a2.21,2.21,0,0,0,0-1.547,1.931,1.931,0,0,0-.392-.632,1.828,1.828,0,0,0-1.36-.58,1.816,1.816,0,0,0-1.355.58,1.929,1.929,0,0,0-.392.632,2.127,2.127,0,0,0-.14.772" transform="translate(7.468)" fill="#fff"/>
+                  <path id="Path_183591" data-name="Path 183591" d="M0,.22A.233.233,0,0,1,.055.065.2.2,0,0,1,.22,0H1.854A.344.344,0,0,1,2,.035a.317.317,0,0,1,.13.12q.634,1.025,1.26,2.019T4.653,4.194v-4a.245.245,0,0,1,.08-.14A.212.212,0,0,1,4.873,0H6.3a.265.265,0,0,1,.175.058.2.2,0,0,1,.07.162V7.228a.176.176,0,0,1-.06.147.258.258,0,0,1-.165.048H4.723a.167.167,0,0,1-.115-.045.777.777,0,0,1-.1-.12L3.189,5.083q-.65-1.074-1.32-2.174V7.2a.237.237,0,0,1-.05.165.237.237,0,0,1-.18.055H.22A.208.208,0,0,1,.052,7.36.23.23,0,0,1,0,7.208Z" transform="translate(16.354 0.11)" fill="#fff"/>
+                  <path id="Path_183592" data-name="Path 183592" d="M0,.23A.244.244,0,0,1,.055.063.209.209,0,0,1,.22,0H3.449a2.429,2.429,0,0,1,.965.192A2.521,2.521,0,0,1,5.2.715a2.442,2.442,0,0,1,.527.772,2.334,2.334,0,0,1,.193.942,2.237,2.237,0,0,1-.093.647,2.4,2.4,0,0,1-.257.575,2.433,2.433,0,0,1-.392.485,2.557,2.557,0,0,1-.5.372L5.963,6.928q.035.07.09.165a.341.341,0,0,1,.055.165.148.148,0,0,1-.052.123.22.22,0,0,1-.143.042H4.2a.25.25,0,0,1-.152-.05.227.227,0,0,1-.088-.135L2.744,4.953h-.81V7.208q0,.215-.23.215H.22A.234.234,0,0,1,.06,7.37.205.205,0,0,1,0,7.208ZM3.914,2.449a.864.864,0,0,0-.055-.3A.988.988,0,0,0,3.7,1.874a.911.911,0,0,0-.24-.209.83.83,0,0,0-.31-.11l-.262-.017q-.122-.008-.267-.008h-.69V3.364h.92c.06,0,.113,0,.16,0s.1-.009.155-.015a.781.781,0,0,0,.315-.1.821.821,0,0,0,.235-.2.909.909,0,0,0,.145-.275.994.994,0,0,0,.05-.312" transform="translate(24.678 0.103)" fill="#2f2f2f"/>
+                  <path id="Path_183593" data-name="Path 183593" d="M0,.22A.23.23,0,0,1,.055.065.2.2,0,0,1,.22,0h1.47a.281.281,0,0,1,.16.06.187.187,0,0,1,.085.16V7.2q0,.22-.245.22H.22A.194.194,0,0,1,0,7.2Z" transform="translate(31.721 0.103)" fill="#2f2f2f"/>
+                  <path id="Path_183594" data-name="Path 183594" d="M0,.23A.228.228,0,0,1,.057.065.2.2,0,0,1,.195,0H4.978a.22.22,0,0,1,.172.065A.255.255,0,0,1,5.208.24V1.476a.26.26,0,0,1-.06.162.209.209,0,0,1-.175.077H1.934V3.264H4.178a.248.248,0,0,1,.16.052.2.2,0,0,1,.065.168V4.678a.27.27,0,0,1-.057.163.186.186,0,0,1-.157.077H1.934V7.208q0,.215-.23.215H.18A.189.189,0,0,1,0,7.212Z" transform="translate(35.305 0.102)" fill="#2f2f2f"/>
+                  <path id="Path_183595" data-name="Path 183595" d="M2.73.2A.148.148,0,0,1,2.762.13.356.356,0,0,1,2.83.065.339.339,0,0,1,2.915.018.232.232,0,0,1,3,0h1.28a.214.214,0,0,1,.145.052.666.666,0,0,1,.09.093L4.639.43,7.263,7.2a.146.146,0,0,1-.015.162.243.243,0,0,1-.19.063H5.624a.313.313,0,0,1-.177-.042.272.272,0,0,1-.1-.142q-.1-.255-.195-.508t-.19-.508H2.31q-.1.255-.193.508t-.192.508a.251.251,0,0,1-.255.185H.2a.244.244,0,0,1-.158-.05.119.119,0,0,1-.022-.15Zm.91,2.139q-.1.255-.192.55t-.192.594q-.1.3-.193.592t-.192.547H4.4Z" transform="translate(40.362 0.103)" fill="#2f2f2f"/>
+                </g>
+                <text id="siempre_hay_oportunidad_de_ganar" data-name="siempre hay oportunidad de ganar" transform="translate(8.527 26.592)" fill="#1a1a1a" font-size="1.5" font-family="Helvetica"><tspan x="0" y="0">siemp</tspan><tspan y="0" letter-spacing="-0.015em">r</tspan><tspan y="0">e hay oportunidad de ganar</tspan></text>
+                <g id="Group_137332" data-name="Group 137332" transform="translate(9.26 0)">
+                  <path id="Path_183596" data-name="Path 183596" d="M22.2,1.812c-2.588-4.042-7.742-.058-7.742-.058l-.582.433c0,.033-.11.167-.111.2.014-.306-5.489-4.2-8.122-.8C2.705,5.376,0,3.926,0,3.926A4.549,4.549,0,0,0,4.363,7.009c3.28.2,8.468-.033,9.568-3.147,1.219,2.751,5.967,3.379,9.062,3.47a4.549,4.549,0,0,0,4.624-2.678s-2.825,1.2-5.413-2.842" transform="translate(0.314 6.264)" fill="#f4f3f2"/>
+                  <path id="Path_183597" data-name="Path 183597" d="M5.973,2.986A2.986,2.986,0,1,1,2.986,0,2.986,2.986,0,0,1,5.973,2.986" transform="translate(6.697 0.205)" fill="#f4f3f2"/>
+                  <path id="Path_183598" data-name="Path 183598" d="M3.191,6.381A3.19,3.19,0,1,1,6.381,3.19a3.194,3.194,0,0,1-3.19,3.191m0-5.973A2.782,2.782,0,1,0,5.973,3.19,2.785,2.785,0,0,0,3.191.408" transform="translate(6.493)" fill="#2f2f2f"/>
+                  <path id="Path_183599" data-name="Path 183599" d="M5.973,2.986A2.986,2.986,0,1,1,2.986,0,2.986,2.986,0,0,1,5.973,2.986" transform="translate(15.493 0.205)" fill="#f4f3f2"/>
+                  <path id="Path_183600" data-name="Path 183600" d="M3.19,6.381A3.19,3.19,0,1,1,6.381,3.19,3.194,3.194,0,0,1,3.19,6.381m0-5.973A2.782,2.782,0,1,0,5.973,3.19,2.785,2.785,0,0,0,3.19.408" transform="translate(15.289)" fill="#2f2f2f"/>
+                  <path id="Path_183601" data-name="Path 183601" d="M2.828,1.152A1.615,1.615,0,0,0,1.584.409a1.876,1.876,0,0,0-1.255.737L0,.9A2.27,2.27,0,0,1,1.577,0,1.988,1.988,0,0,1,3.148.9Z" transform="translate(12.505 2.165)" fill="#2f2f2f"/>
+                  <path id="Path_183602" data-name="Path 183602" d="M10.146,1.2c-.095-.075-.194-.144-.3-.209S9.647.861,9.542.8,9.33.688,9.223.635,9.005.533,8.894.49A4.419,4.419,0,0,0,7.51.162a3.626,3.626,0,0,0-2.61.893,5.249,5.249,0,0,0-.506.5c-.16.178-.312.365-.469.549s-.32.367-.5.538c-.044.043-.091.083-.136.125s-.095.079-.142.118S3.049,2.958,3,3c-.025.019-.051.035-.077.052l-.078.05a3.034,3.034,0,0,1-.673.305c-.059.017-.118.037-.177.051l-.179.041c-.06.013-.121.021-.181.031l-.091.014-.091.009A6.053,6.053,0,0,1,0,3.507a6.931,6.931,0,0,0,1.44-.05,3.3,3.3,0,0,0,1.326-.484,3.49,3.49,0,0,0,.546-.449c.168-.167.324-.349.477-.534A8.6,8.6,0,0,1,4.777.912,3.834,3.834,0,0,1,6.059.183,3.536,3.536,0,0,1,7.521.016a3.96,3.96,0,0,1,.723.135,4.722,4.722,0,0,1,.687.255,5.1,5.1,0,0,1,.638.353,4.355,4.355,0,0,1,.577.441" transform="translate(2.587 7.68)" fill="#2f2f2f"/>
+                  <path id="Path_183603" data-name="Path 183603" d="M0,1.246A5.962,5.962,0,0,1,.62.834,7.059,7.059,0,0,1,1.284.492,5.7,5.7,0,0,1,2.717.054,3.843,3.843,0,0,1,4.225.1,3.313,3.313,0,0,1,5.573.789a4.049,4.049,0,0,1,.53.545l.229.3c.038.049.074.1.114.146l.116.143c.076.1.158.188.238.281.039.047.082.091.123.136s.083.091.125.135c.087.087.17.177.26.26.044.042.088.085.133.127l.137.123A5.234,5.234,0,0,0,8.794,3.8a3.234,3.234,0,0,0,.694.237,2.264,2.264,0,0,0,.365.05,1.415,1.415,0,0,0,.369-.021,1.423,1.423,0,0,1-.369.049,2.309,2.309,0,0,1-.374-.027,2.727,2.727,0,0,1-.367-.081,3.722,3.722,0,0,1-.355-.123,4.4,4.4,0,0,1-.667-.348,6,6,0,0,1-.607-.443c-.194-.158-.376-.331-.553-.507-.044-.045-.086-.09-.13-.136s-.087-.09-.128-.137c-.083-.093-.168-.185-.247-.281s-.16-.192-.236-.291L5.961,1.45A3.863,3.863,0,0,0,5.452.933,3.166,3.166,0,0,0,4.182.27,3.466,3.466,0,0,0,3.466.165Q3.284.157,3.1.167C2.98.172,2.859.182,2.738.2a5.3,5.3,0,0,0-.719.145,6.477,6.477,0,0,0-.7.233C1.09.666.866.769.645.879Q.48.963.318,1.055C.21,1.115.1,1.178,0,1.246" transform="translate(15.187 7.743)" fill="#2f2f2f"/>
+                  <path id="Path_183604" data-name="Path 183604" d="M5.391,0A5.213,5.213,0,0,1,4.8.39c-.206.116-.417.225-.633.324a8.658,8.658,0,0,1-1.34.481c-.115.029-.23.059-.347.084s-.233.048-.35.07l-.176.028-.088.014L1.774,1.4c-.059.007-.118.015-.177.021l-.178.016A6.2,6.2,0,0,1,0,1.4c.236-.02.47-.032.7-.061s.464-.056.694-.092.458-.081.686-.128c.113-.026.227-.049.34-.078s.225-.056.338-.085Q3.432.772,4.09.532c.219-.08.438-.162.654-.253S5.176.1,5.391,0" transform="translate(6.907 10.549)" fill="#2f2f2f"/>
+                  <path id="Path_183605" data-name="Path 183605" d="M0,0c.213.106.43.2.65.284L.815.348.981.407c.056.019.11.041.166.058l.168.054c.447.144.9.26,1.359.361.23.044.459.1.692.13l.174.029c.058.01.116.021.174.028l.35.048c.058.008.116.018.175.025l.176.019.352.041c.118.016.236.021.354.033s.237.023.355.038c-.118.013-.237.022-.356.031-.06.005-.119.008-.179.012s-.119.009-.179.008H4.4c-.06,0-.12,0-.179,0s-.119-.006-.179-.01l-.358-.025c-.06,0-.119-.012-.178-.019l-.178-.023c-.119-.016-.238-.029-.355-.053l-.353-.067A8.39,8.39,0,0,1,1.248.7C1.137.656,1.026.612.919.557L.757.479.6.394A3.924,3.924,0,0,1,0,0" transform="translate(16.948 10.811)" fill="#2f2f2f"/>
+                  <path id="Path_183606" data-name="Path 183606" d="M2.8.085A2.538,2.538,0,0,0,2.434.1c-.06,0-.12.015-.179.021L2.077.15a7.149,7.149,0,0,0-.7.164C1.32.331,1.262.347,1.2.365L1.033.419.947.446.862.476.69.534C.576.574.463.617.347.656S.119.742,0,.778C.1.7.2.639.307.572S.523.452.633.4C.689.372.746.346.8.322L.887.284.974.251,1.149.188c.059-.019.119-.036.178-.054A3.516,3.516,0,0,1,2.06,0c.062,0,.125,0,.187,0s.124,0,.187.009A1.391,1.391,0,0,1,2.8.085" transform="translate(8.276 9.231)" fill="#2f2f2f"/>
+                  <path id="Path_183607" data-name="Path 183607" d="M0,.047S.73-.228,2.129.553" transform="translate(17.004 9.538)" fill="#2f2f2f"/>
+                  <path id="Path_183608" data-name="Path 183608" d="M0,.088A.91.91,0,0,1,.274.014.7.7,0,0,1,.345.006L.416,0c.047,0,.1,0,.143,0A2.319,2.319,0,0,1,1.12.1a3.2,3.2,0,0,1,.528.2c.084.043.166.089.248.136s.158.1.234.158C2.04.562,1.954.526,1.868.49l-.13-.05L1.609.39C1.521.361,1.436.325,1.348.3S1.174.239,1.085.216.909.169.82.147L.686.12.55.1C.505.092.46.089.414.082S.323.075.277.075A1.37,1.37,0,0,0,0,.088" transform="translate(17.004 9.497)" fill="#2f2f2f"/>
+                  <path id="Path_183609" data-name="Path 183609" d="M27.852,4.671a2.986,2.986,0,0,1-1.616.083A5.838,5.838,0,0,1,22.69,1.906,3.853,3.853,0,0,0,20.056.062C17.5-.381,14.767,1.708,14.654,1.8l-.6.446a5.454,5.454,0,0,0-.7-.515,10.838,10.838,0,0,0-2.1-1.052A6.467,6.467,0,0,0,8.416.225,3.645,3.645,0,0,0,5.8,1.663,5.862,5.862,0,0,1,2.039,4.175,3.049,3.049,0,0,1,.41,3.95L0,3.73l.116.45A4.225,4.225,0,0,0,.98,5.722a5.067,5.067,0,0,0,3.684,1.7c.15.009.3.018.465.024,3.05.138,7.748-.133,9.135-2.9,1.558,2.585,6.277,3.115,9.038,3.2a5.068,5.068,0,0,0,3.822-1.356,4.225,4.225,0,0,0,1-1.457l.156-.438ZM26.825,6.1a4.658,4.658,0,0,1-3.512,1.228A21.334,21.334,0,0,1,18.131,6.6c-1.939-.575-3.184-1.456-3.7-2.619l-.208-.47L14.053,4c-.462,1.307-1.747,2.21-3.82,2.686a20.615,20.615,0,0,1-5.543.326A4.66,4.66,0,0,1,1.3,5.471a4.2,4.2,0,0,1-.64-.994,3.724,3.724,0,0,0,1.393.107A6.081,6.081,0,0,0,6.123,1.913,3.364,3.364,0,0,1,9.131.618a9.1,9.1,0,0,1,4.6,1.88l.364.385.331-.41L14.9,2.12C14.928,2.1,17.614.052,19.987.464a3.463,3.463,0,0,1,2.359,1.662,6.082,6.082,0,0,0,3.809,3.028,3.724,3.724,0,0,0,1.4.019,4.185,4.185,0,0,1-.727.932" transform="translate(0 6.059)" fill="#2f2f2f"/>
+                </g>
+              </g>
+            </g>
+            <g id="Group_137321" data-name="Group 137321" transform="translate(80.895 76.07)">
+              <path id="Path_184346" data-name="Path 184346" d="M280.678,225.379s48.8,5.214,60.932-1.107l-26.147-10.952-27.882-3.168Z" transform="translate(-275.715 -169.784)" fill="#332e20"/>
+              <path id="Path_184347" data-name="Path 184347" d="M278.612,213.782s4.726-34.093,34.657-38.189,29.615,32.784,29.615,32.784,6.3,11.325,0,10.379S278.612,213.782,278.612,213.782Z" transform="translate(-276.041 -175.276)" fill="#332e20"/>
+              <path id="Path_184349" data-name="Path 184349" d="M277.487,222.728a70.2,70.2,0,0,1-1.1-12.283,5.143,5.143,0,0,1,1.977-4.016c3.61-2.828,13.12-7.577,35.172-5.711,23.312,1.973,29.955,9.8,31.8,13.455a5.089,5.089,0,0,1,.4,3.332l-1,4.874a5.28,5.28,0,0,1-7.344,3.752c-9.115-4.051-28.134-9.41-52.654.58A5.3,5.3,0,0,1,277.487,222.728Z" transform="translate(-276.39 -171.336)" fill="#f6cb02"/>
+              <path id="Path_184356" data-name="Path 184356" d="M276.391,210a70.2,70.2,0,0,0,1.1,12.283,5.3,5.3,0,0,0,7.253,3.984c24.52-9.99,43.539-4.631,52.654-.58a5.28,5.28,0,0,0,7.344-3.752l1-4.874a5.089,5.089,0,0,0-.4-3.332,16.92,16.92,0,0,0-6.163-6.348c3.09,1.743,4.146,13.1,2.26,14.908s-4.594.41-4.594.41c-17.225-8.94-43.555-3.035-49.461-1.476s-5.988-4.757-6.726-10.631c-.725-5.763,2.632-7.39,2.759-7.451a21.457,21.457,0,0,0-5.051,2.843A5.143,5.143,0,0,0,276.391,210Z" transform="translate(-276.39 -170.888)" fill="#f6cb02" opacity="0.56" style="mix-blend-mode: multiply;isolation: isolate"/>
+            </g>
+          </g>
+          <g id="Group_137327" data-name="Group 137327" transform="matrix(0.966, -0.259, 0.259, 0.966, -17180.342, -17841.064)">
+            <path id="Path_184357" data-name="Path 184357" d="M30.8,6.49c-.991-2.094-3.071-2.366-4.9-2.114a11.425,11.425,0,0,0-1.4.289,1.171,1.171,0,0,1-1.314-.521,1.137,1.137,0,0,1-.174-.606c0-.473-.017-.732-.017-.732C22.992,1.256,17.844,0,11.494,0S0,1.256,0,2.806c0,0,.177,16.772,4.515,25.519h.007A2.6,2.6,0,0,0,5.989,29.57a12.04,12.04,0,0,0,3.779.878c.551.051,1.13.078,1.726.078,3.579,0,6.527-.96,6.976-2.2h.065c.283-.569.667-1.536.96-2.3a2.682,2.682,0,0,1,1.583-1.549C31.78,20.486,32.716,10.531,30.8,6.49Zm-2.588,9.073c-.092.245-.187.477-.293.7a7.511,7.511,0,0,1-6.21,4.219.445.445,0,0,1-.487-.538q.108-.511.2-1.021c.579-2.973.95-5.986,1.188-8.587a1.434,1.434,0,0,0,.909.3,1.135,1.135,0,0,0,.776-.323,1.149,1.149,0,0,0,.347-.763,2.793,2.793,0,0,1,2.3-2.949C29.812,6.159,30.305,9.9,28.215,15.563Z" fill="#332e20"/>
+            <path id="Path_184358" data-name="Path 184358" d="M7.039,0C7.028.041,7.015.085,7,.13c-.857,2.8-3.272,4.526-5.161,5.49a1.266,1.266,0,0,1-1.781-1.5c.253-.818.452-1.4.452-1.4l.034-.054q-.1.51-.2,1.021a.445.445,0,0,0,.487.538A7.511,7.511,0,0,0,7.039,0Z" transform="translate(20.884 16.261)" fill="#2f2f2f"/>
+            <path id="Path_184359" data-name="Path 184359" d="M2.853.232A4.134,4.134,0,0,0,0,3.551,15.8,15.8,0,0,0,.136,0,1.171,1.171,0,0,0,1.45.521,11.425,11.425,0,0,1,2.853.232Z" transform="translate(23.047 4.143)" fill="#2f2f2f"/>
+            <path id="Path_184360" data-name="Path 184360" d="M4.372.376A3.059,3.059,0,0,1,5.825,0,2.274,2.274,0,0,1,7.282.512,3.308,3.308,0,0,1,8.2,1.778c.05.119.113.236.153.359l.109.37c.035.124.075.247.106.372l.068.377a13.3,13.3,0,0,1-.313,6.037,12.453,12.453,0,0,1-1.232,2.793A12.052,12.052,0,0,1,6.2,13.33a11.515,11.515,0,0,1-1.025,1.127A13.438,13.438,0,0,1,0,17.448a16.361,16.361,0,0,0,4.8-3.366,13.282,13.282,0,0,0,1.732-2.325A12.2,12.2,0,0,0,7.669,9.1a12.8,12.8,0,0,0,.513-2.851l.031-.362.006-.364c0-.243.014-.486.005-.729-.032-.485-.036-.976-.112-1.451l-.045-.36c-.024-.117-.054-.232-.081-.349L7.9,2.282c-.031-.115-.079-.222-.117-.335A2.975,2.975,0,0,0,7.065.763,2.017,2.017,0,0,0,5.815.179,3.015,3.015,0,0,0,5.09.2,3.031,3.031,0,0,0,4.372.376Z" transform="translate(21.864 5.543)" fill="#f6cb02"/>
+            <path id="Path_184361" data-name="Path 184361" d="M22.88,0a1.03,1.03,0,0,1-.292.706,2.943,2.943,0,0,1-.606.495,8.069,8.069,0,0,1-1.4.672,18,18,0,0,1-2.994.778,35.625,35.625,0,0,1-6.144.511A35.544,35.544,0,0,1,5.3,2.652,18.009,18.009,0,0,1,2.3,1.873,8.057,8.057,0,0,1,.9,1.2a2.963,2.963,0,0,1-.607-.5A1.031,1.031,0,0,1,0,0,.981.981,0,0,0,.366.634a2.881,2.881,0,0,0,.622.41A7.815,7.815,0,0,0,2.4,1.556a21.834,21.834,0,0,0,2.973.571,48.079,48.079,0,0,0,6.063.355A48.025,48.025,0,0,0,17.5,2.128a21.8,21.8,0,0,0,2.973-.571,7.814,7.814,0,0,0,1.416-.512,2.881,2.881,0,0,0,.622-.41A.98.98,0,0,0,22.88,0Z" transform="translate(0.055 2.806)" fill="#f6cb02"/>
+            <path id="Path_184362" data-name="Path 184362" d="M20.738,2.145c0,.613-1.243,1.164-3.235,1.559a38.837,38.837,0,0,1-7.136.586A38.8,38.8,0,0,1,3.234,3.7C1.243,3.309,0,2.758,0,2.145,0,.96,4.641,0,10.367,0S20.738.96,20.738,2.145Z" transform="translate(1.127 0.661)" fill="#f6cb02"/>
+            <path id="Path_184363" data-name="Path 184363" d="M14.269.592a38.837,38.837,0,0,1-7.136.586A38.8,38.8,0,0,1,0,.592,38.466,38.466,0,0,1,7.133,0,38.5,38.5,0,0,1,14.269.592Z" transform="translate(4.361 3.773)" fill="#381f00"/>
+            <g id="Group_137325" data-name="Group 137325" transform="translate(4.361 3.773)">
+              <g id="Group_137324" data-name="Group 137324" clip-path="url(#clip-path-36)">
+                <g id="Group_137323" data-name="Group 137323" transform="translate(1.606 0.022)" opacity="0.3" style="mix-blend-mode: screen;isolation: isolate">
+                  <path id="Path_184364" data-name="Path 184364" d="M.556.278A.278.278,0,1,1,.278,0,.278.278,0,0,1,.556.278Z" transform="translate(6.976 0.317)" fill="#ded9d6"/>
+                  <circle id="Ellipse_1861" data-name="Ellipse 1861" cx="0.278" cy="0.278" r="0.278" transform="translate(6.147 0.021)" fill="#ded9d6"/>
+                  <path id="Path_184365" data-name="Path 184365" d="M.385.193A.193.193,0,1,1,.193,0,.193.193,0,0,1,.385.193Z" transform="translate(7.966 0.594)" fill="#ded9d6"/>
+                  <path id="Path_184366" data-name="Path 184366" d="M.385.193A.193.193,0,1,1,.193,0,.193.193,0,0,1,.385.193Z" transform="translate(6.731 0.033)" fill="#ded9d6"/>
+                  <path id="Path_184367" data-name="Path 184367" d="M.386.193A.193.193,0,1,1,.193,0,.193.193,0,0,1,.386.193Z" transform="translate(5.719 0.015)" fill="#ded9d6"/>
+                  <path id="Path_184368" data-name="Path 184368" d="M.385.193A.193.193,0,1,1,.193,0,.192.192,0,0,1,.385.193Z" transform="translate(3.987 0.033)" fill="#ded9d6"/>
+                  <path id="Path_184369" data-name="Path 184369" d="M.386.193A.193.193,0,1,1,.193,0,.193.193,0,0,1,.386.193Z" transform="translate(3.546 0.033)" fill="#ded9d6"/>
+                  <path id="Path_184370" data-name="Path 184370" d="M.385.193A.193.193,0,1,1,.193,0,.192.192,0,0,1,.385.193Z" transform="translate(1.487 0.169)" fill="#ded9d6"/>
+                  <path id="Path_184371" data-name="Path 184371" d="M.386.193A.193.193,0,1,1,.193,0,.193.193,0,0,1,.386.193Z" transform="translate(8.878 0.728)" fill="#ded9d6"/>
+                  <path id="Path_184372" data-name="Path 184372" d="M.274.137A.137.137,0,1,1,.137,0,.137.137,0,0,1,.274.137Z" transform="translate(8.414 0.476)" fill="#ded9d6"/>
+                  <path id="Path_184373" data-name="Path 184373" d="M.385.193A.193.193,0,1,1,.193,0,.193.193,0,0,1,.385.193Z" transform="translate(9.039 0.124)" fill="#ded9d6"/>
+                  <path id="Path_184374" data-name="Path 184374" d="M.193.1A.1.1,0,1,1,.1,0,.1.1,0,0,1,.193.1Z" transform="translate(8.733 0.632)" fill="#ded9d6"/>
+                  <path id="Path_184375" data-name="Path 184375" d="M.272.136A.136.136,0,1,1,.136,0,.136.136,0,0,1,.272.136Z" transform="translate(8.733 0.31)" fill="#ded9d6"/>
+                  <path id="Path_184376" data-name="Path 184376" d="M.272.136A.136.136,0,1,1,.136,0,.136.136,0,0,1,.272.136Z" transform="translate(10.079 0.253)" fill="#ded9d6"/>
+                  <path id="Path_184377" data-name="Path 184377" d="M.272.136A.136.136,0,1,1,.136,0,.136.136,0,0,1,.272.136Z" transform="translate(10.414 0.28)" fill="#ded9d6"/>
+                  <path id="Path_184378" data-name="Path 184378" d="M.193.1A.1.1,0,1,1,.1,0,.1.1,0,0,1,.193.1Z" transform="translate(8.592 0.173)" fill="#ded9d6"/>
+                  <path id="Path_184379" data-name="Path 184379" d="M.193.1A.1.1,0,1,1,.1,0,.1.1,0,0,1,.193.1Z" transform="translate(9.232 0.536)" fill="#ded9d6"/>
+                  <circle id="Ellipse_1862" data-name="Ellipse 1862" cx="0.096" cy="0.096" r="0.096" transform="translate(9.306 0.739)" fill="#ded9d6"/>
+                  <path id="Path_184380" data-name="Path 184380" d="M.193.1A.1.1,0,1,1,.1,0,.1.1,0,0,1,.193.1Z" transform="translate(10.255 0.52)" fill="#ded9d6"/>
+                  <path id="Path_184381" data-name="Path 184381" d="M.193.1A.1.1,0,1,1,.1,0,.1.1,0,0,1,.193.1Z" transform="translate(10.747 0.32)" fill="#ded9d6"/>
+                  <path id="Path_184382" data-name="Path 184382" d="M.193.1A.1.1,0,1,1,.1,0,.1.1,0,0,1,.193.1Z" transform="translate(8.83 0.111)" fill="#ded9d6"/>
+                  <path id="Path_184383" data-name="Path 184383" d="M.193.1A.1.1,0,1,1,.1,0,.1.1,0,0,1,.193.1Z" transform="translate(7.218 0.028)" fill="#ded9d6"/>
+                  <path id="Path_184384" data-name="Path 184384" d="M.193.1A.1.1,0,1,1,.1,0,.1.1,0,0,1,.193.1Z" transform="translate(5.529 0.015)" fill="#ded9d6"/>
+                  <circle id="Ellipse_1863" data-name="Ellipse 1863" cx="0.096" cy="0.096" r="0.096" transform="translate(4.969 0)" fill="#ded9d6"/>
+                  <path id="Path_184385" data-name="Path 184385" d="M.193.1A.1.1,0,1,1,.1,0,.1.1,0,0,1,.193.1Z" transform="translate(4.743 0)" fill="#ded9d6"/>
+                  <circle id="Ellipse_1864" data-name="Ellipse 1864" cx="0.096" cy="0.096" r="0.096" transform="translate(4.515 0.015)" fill="#ded9d6"/>
+                  <circle id="Ellipse_1865" data-name="Ellipse 1865" cx="0.096" cy="0.096" r="0.096" transform="translate(3.873 0.361)" fill="#ded9d6"/>
+                  <circle id="Ellipse_1866" data-name="Ellipse 1866" cx="0.096" cy="0.096" r="0.096" transform="translate(3.331 0.055)" fill="#ded9d6"/>
+                  <circle id="Ellipse_1867" data-name="Ellipse 1867" cx="0.096" cy="0.096" r="0.096" transform="translate(1.873 0.125)" fill="#ded9d6"/>
+                  <circle id="Ellipse_1868" data-name="Ellipse 1868" cx="0.096" cy="0.096" r="0.096" transform="translate(1.268 0.195)" fill="#ded9d6"/>
+                  <path id="Path_184386" data-name="Path 184386" d="M.193.1A.1.1,0,1,1,.1,0,.1.1,0,0,1,.193.1Z" transform="translate(1.049 0.221)" fill="#ded9d6"/>
+                  <path id="Path_184387" data-name="Path 184387" d="M.193.1A.1.1,0,1,1,.1,0,.1.1,0,0,1,.193.1Z" transform="translate(0.689 0.249)" fill="#ded9d6"/>
+                  <path id="Path_184388" data-name="Path 184388" d="M.193.1A.1.1,0,1,1,.1,0,.1.1,0,0,1,.193.1Z" transform="translate(0.131 0.304)" fill="#ded9d6"/>
+                  <path id="Path_184389" data-name="Path 184389" d="M.193.1A.1.1,0,1,1,.1,0,.1.1,0,0,1,.193.1Z" transform="translate(0.339 0.291)" fill="#ded9d6"/>
+                  <path id="Path_184390" data-name="Path 184390" d="M.193.1A.1.1,0,1,1,.1,0,.1.1,0,0,1,.193.1Z" transform="translate(1.172 0.4)" fill="#ded9d6"/>
+                  <circle id="Ellipse_1869" data-name="Ellipse 1869" cx="0.096" cy="0.096" r="0.096" transform="translate(2.983 0.07)" fill="#ded9d6"/>
+                  <circle id="Ellipse_1870" data-name="Ellipse 1870" cx="0.033" cy="0.033" r="0.033" transform="translate(10.991 0.349)" fill="#ded9d6"/>
+                  <path id="Path_184391" data-name="Path 184391" d="M.11.055A.055.055,0,1,1,.055,0,.055.055,0,0,1,.11.055Z" transform="translate(9.468 0.193)" fill="#ded9d6"/>
+                  <path id="Path_184392" data-name="Path 184392" d="M.11.055A.055.055,0,1,1,.055,0,.055.055,0,0,1,.11.055Z" transform="translate(7.411 0.193)" fill="#ded9d6"/>
+                  <path id="Path_184393" data-name="Path 184393" d="M.11.055A.055.055,0,1,1,.055,0,.055.055,0,0,1,.11.055Z" transform="translate(6.814 0.458)" fill="#ded9d6"/>
+                  <circle id="Ellipse_1871" data-name="Ellipse 1871" cx="0.055" cy="0.055" r="0.055" transform="translate(5.373 0.014)" fill="#ded9d6"/>
+                  <circle id="Ellipse_1872" data-name="Ellipse 1872" cx="0.055" cy="0.055" r="0.055" transform="translate(2.847 0.078)" fill="#ded9d6"/>
+                  <circle id="Ellipse_1873" data-name="Ellipse 1873" cx="0.055" cy="0.055" r="0.055" transform="translate(2.873 0.225)" fill="#ded9d6"/>
+                  <path id="Path_184394" data-name="Path 184394" d="M.11.055A.055.055,0,1,1,.055,0,.055.055,0,0,1,.11.055Z" transform="translate(2.087 0.111)" fill="#ded9d6"/>
+                  <path id="Path_184395" data-name="Path 184395" d="M.11.055A.055.055,0,1,1,.055,0,.055.055,0,0,1,.11.055Z" transform="translate(1.406 0.483)" fill="#ded9d6"/>
+                  <circle id="Ellipse_1874" data-name="Ellipse 1874" cx="0.055" cy="0.055" r="0.055" transform="translate(0.896 0.236)" fill="#ded9d6"/>
+                  <path id="Path_184396" data-name="Path 184396" d="M.11.055A.055.055,0,1,1,.055,0,.055.055,0,0,1,.11.055Z" transform="translate(0.558 0.263)" fill="#ded9d6"/>
+                  <circle id="Ellipse_1875" data-name="Ellipse 1875" cx="0.055" cy="0.055" r="0.055" transform="translate(0 0.332)" fill="#ded9d6"/>
+                  <circle id="Ellipse_1876" data-name="Ellipse 1876" cx="0.055" cy="0.055" r="0.055" transform="translate(6.093 0.014)" fill="#ded9d6"/>
+                  <path id="Path_184397" data-name="Path 184397" d="M.11.055A.055.055,0,1,1,.055,0,.055.055,0,0,1,.11.055Z" transform="translate(5.571 0.247)" fill="#ded9d6"/>
+                  <circle id="Ellipse_1877" data-name="Ellipse 1877" cx="0.055" cy="0.055" r="0.055" transform="translate(5.224 0.023)" fill="#ded9d6"/>
+                  <path id="Path_184398" data-name="Path 184398" d="M.109.055A.055.055,0,1,1,.055,0,.055.055,0,0,1,.109.055Z" transform="translate(4.899 0.193)" fill="#ded9d6"/>
+                  <circle id="Ellipse_1878" data-name="Ellipse 1878" cx="0.055" cy="0.055" r="0.055" transform="translate(4.373 0.014)" fill="#ded9d6"/>
+                  <path id="Path_184399" data-name="Path 184399" d="M.11.055A.055.055,0,1,1,.055,0,.055.055,0,0,1,.11.055Z" transform="translate(3.897 0.014)" fill="#ded9d6"/>
+                  <path id="Path_184400" data-name="Path 184400" d="M.11.055A.055.055,0,1,1,.055,0,.055.055,0,0,1,.11.055Z" transform="translate(4.688 0.193)" fill="#ded9d6"/>
+                  <circle id="Ellipse_1879" data-name="Ellipse 1879" cx="0.055" cy="0.055" r="0.055" transform="translate(3.428 0.291)" fill="#ded9d6"/>
+                  <circle id="Ellipse_1880" data-name="Ellipse 1880" cx="0.055" cy="0.055" r="0.055" transform="translate(3.19 0.057)" fill="#ded9d6"/>
+                  <path id="Path_184401" data-name="Path 184401" d="M.11.055A.055.055,0,1,1,.055,0,.055.055,0,0,1,.11.055Z" transform="translate(7.477 0.069)" fill="#ded9d6"/>
+                  <path id="Path_184402" data-name="Path 184402" d="M.11.055A.055.055,0,1,1,.055,0,.055.055,0,0,1,.11.055Z" transform="translate(9.952 0.225)" fill="#ded9d6"/>
+                  <path id="Path_184403" data-name="Path 184403" d="M.067.033A.033.033,0,1,1,.033,0,.033.033,0,0,1,.067.033Z" transform="translate(11.112 0.356)" fill="#ded9d6"/>
+                  <path id="Path_184404" data-name="Path 184404" d="M.193.1A.1.1,0,1,1,.1,0,.1.1,0,0,1,.193.1Z" transform="translate(7.157 0.921)" fill="#ded9d6"/>
+                  <path id="Path_184405" data-name="Path 184405" d="M.385.193A.193.193,0,1,1,.193,0,.193.193,0,0,1,.385.193Z" transform="translate(7.918 1.054)" fill="#ded9d6"/>
+                  <path id="Path_184406" data-name="Path 184406" d="M.442.221A.221.221,0,1,1,.221,0,.221.221,0,0,1,.442.221Z" transform="translate(8.087 0.078)" fill="#ded9d6"/>
+                  <circle id="Ellipse_1881" data-name="Ellipse 1881" cx="0.278" cy="0.278" r="0.278" transform="translate(8.303 0.787)" fill="#ded9d6"/>
+                  <path id="Path_184407" data-name="Path 184407" d="M.556.278A.278.278,0,1,1,.278,0,.278.278,0,0,1,.556.278Z" transform="translate(7.411 0.691)" fill="#ded9d6"/>
+                  <path id="Path_184408" data-name="Path 184408" d="M.555.278A.278.278,0,1,1,.278,0,.278.278,0,0,1,.555.278Z" transform="translate(7.532 0.111)" fill="#ded9d6"/>
+                  <path id="Path_184409" data-name="Path 184409" d="M.556.278A.278.278,0,1,1,.278,0,.278.278,0,0,1,.556.278Z" transform="translate(9.468 0.28)" fill="#ded9d6"/>
+                </g>
+              </g>
+            </g>
+            <g id="Group_137326" data-name="Group 137326" transform="translate(1.866 5.444)" opacity="0.3" style="mix-blend-mode: screen;isolation: isolate">
+              <path id="Path_184411" data-name="Path 184411" d="M7.735,24.474a11.786,11.786,0,0,1-3.7-.86C1.136,15.093.26,4.726,0,0A11.892,11.892,0,0,0,1.723.653a20.405,20.405,0,0,0,2.366.537C4.466,6.582,4.929,16.919,7.735,24.474Z" fill="#e3efed"/>
+            </g>
+          </g>
+          <g id="Group_137328" data-name="Group 137328" transform="translate(-17173.959 -17829.166) rotate(-19)">
+            <path id="Path_184173" data-name="Path 184173" d="M12.612,1.029c-1.47-2.3-4.4-.033-4.4-.033l-.33.246c0,.019-.063.095-.063.113C7.829,1.182,4.7-1.029,3.208.9,1.537,3.053,0,2.229,0,2.229A2.584,2.584,0,0,0,2.478,3.981c1.863.114,4.809-.018,5.435-1.787C8.605,3.756,11.3,4.113,13.06,4.164a2.584,2.584,0,0,0,2.626-1.521s-1.6.682-3.075-1.614" transform="translate(0.178 3.558)" fill="#f4f3f2"/>
+            <path id="Path_184174" data-name="Path 184174" d="M3.392,1.7A1.7,1.7,0,1,1,1.7,0a1.7,1.7,0,0,1,1.7,1.7" transform="translate(3.804 0.116)" fill="#f4f3f2"/>
+            <path id="Path_184175" data-name="Path 184175" d="M1.812,3.624A1.812,1.812,0,1,1,3.624,1.812,1.814,1.814,0,0,1,1.812,3.624m0-3.392a1.58,1.58,0,1,0,1.58,1.58A1.582,1.582,0,0,0,1.812.232" transform="translate(3.688)" fill="#2f2f2f"/>
+            <path id="Path_184176" data-name="Path 184176" d="M3.392,1.7A1.7,1.7,0,1,1,1.7,0a1.7,1.7,0,0,1,1.7,1.7" transform="translate(8.8 0.116)" fill="#f4f3f2"/>
+            <path id="Path_184177" data-name="Path 184177" d="M1.812,3.624A1.812,1.812,0,1,1,3.625,1.812,1.814,1.814,0,0,1,1.812,3.624m0-3.392a1.58,1.58,0,1,0,1.58,1.58A1.582,1.582,0,0,0,1.812.232" transform="translate(8.684)" fill="#2f2f2f"/>
+            <path id="Path_184178" data-name="Path 184178" d="M1.606.654A.918.918,0,0,0,.9.232,1.064,1.064,0,0,0,.187.651L0,.513A1.289,1.289,0,0,1,.9,0a1.129,1.129,0,0,1,.892.51Z" transform="translate(7.103 1.23)" fill="#2f2f2f"/>
+            <path id="Path_184179" data-name="Path 184179" d="M5.763.681C5.709.638,5.652.6,5.595.562S5.479.489,5.42.456,5.3.391,5.239.36,5.115.3,5.052.278A2.517,2.517,0,0,0,4.265.092,2.06,2.06,0,0,0,2.783.6,2.971,2.971,0,0,0,2.5.883c-.091.1-.177.207-.266.312s-.182.209-.283.305c-.025.024-.052.047-.077.071s-.054.045-.081.067S1.732,1.68,1.7,1.7s-.029.02-.044.029l-.044.028a1.732,1.732,0,0,1-.382.173c-.034.01-.067.021-.1.029l-.1.023C1,1.992.962,2,.928,2L.877,2.01l-.052.005A3.431,3.431,0,0,1,0,1.992a3.942,3.942,0,0,0,.818-.028,1.873,1.873,0,0,0,.753-.275,2,2,0,0,0,.31-.255c.1-.095.184-.2.271-.3A4.874,4.874,0,0,1,2.714.518,2.174,2.174,0,0,1,3.441.1a2.013,2.013,0,0,1,.83-.095,2.279,2.279,0,0,1,.411.076,2.7,2.7,0,0,1,.39.145,2.9,2.9,0,0,1,.362.2,2.47,2.47,0,0,1,.328.25" transform="translate(1.47 4.362)" fill="#2f2f2f"/>
+            <path id="Path_184180" data-name="Path 184180" d="M0,.708A3.381,3.381,0,0,1,.352.474,4.058,4.058,0,0,1,.73.28,3.234,3.234,0,0,1,1.543.031,2.183,2.183,0,0,1,2.4.056a1.883,1.883,0,0,1,.766.392,2.29,2.29,0,0,1,.3.309L3.6.925c.021.027.042.056.064.083l.066.081c.043.055.09.107.135.16.022.027.047.052.07.078L4,1.4c.049.049.1.1.148.148l.075.072.078.07a2.974,2.974,0,0,0,.69.464,1.835,1.835,0,0,0,.394.135,1.314,1.314,0,0,0,.207.028.807.807,0,0,0,.209-.012.817.817,0,0,1-.21.028,1.315,1.315,0,0,1-.212-.015,1.516,1.516,0,0,1-.208-.046,2.032,2.032,0,0,1-.2-.07,2.5,2.5,0,0,1-.379-.2,3.466,3.466,0,0,1-.345-.252c-.11-.09-.214-.188-.314-.288l-.074-.077c-.024-.026-.049-.051-.073-.078-.047-.053-.1-.105-.14-.16s-.091-.109-.134-.165L3.386.823A2.188,2.188,0,0,0,3.1.53,1.8,1.8,0,0,0,2.375.153a1.958,1.958,0,0,0-.407-.06c-.069,0-.138,0-.207,0S1.624.1,1.555.113A3.053,3.053,0,0,0,1.147.2a3.711,3.711,0,0,0-.4.132C.619.378.492.437.366.5Q.272.547.181.6C.12.633.059.669,0,.708" transform="translate(8.626 4.398)" fill="#2f2f2f"/>
+            <path id="Path_184181" data-name="Path 184181" d="M3.062,0a2.968,2.968,0,0,1-.337.221c-.117.066-.237.128-.36.184A4.916,4.916,0,0,1,1.6.678c-.066.016-.131.033-.2.048s-.132.027-.2.04l-.1.016L1.058.79,1.008.8l-.1.012-.1.009A3.525,3.525,0,0,1,0,.793C.134.781.267.774.4.758S.662.726.793.706s.26-.046.389-.072c.064-.015.129-.028.193-.044S1.5.557,1.567.541q.382-.1.756-.239c.124-.046.249-.092.371-.143S2.94.056,3.062,0" transform="translate(3.924 5.992)" fill="#2f2f2f"/>
+            <path id="Path_184182" data-name="Path 184182" d="M0,0C.121.06.245.113.37.161L.463.2.557.231C.589.242.62.254.652.264l.1.031C1,.376,1.259.443,1.519.5c.131.025.261.054.393.074l.1.017c.033.005.066.012.1.016l.2.027.1.014.1.011.2.023c.067.009.134.012.2.019s.134.013.2.022c-.067.007-.135.012-.2.017l-.1.007c-.034,0-.068,0-.1,0H2.4L2.3.745l-.2-.014c-.034,0-.068-.006-.1-.011l-.1-.013C1.824.7,1.757.69,1.69.677l-.2-.038A4.788,4.788,0,0,1,.709.4C.646.373.583.347.522.317L.43.272.34.224A2.227,2.227,0,0,1,0,0" transform="translate(9.627 6.141)" fill="#2f2f2f"/>
+            <path id="Path_184183" data-name="Path 184183" d="M1.589.048a1.481,1.481,0,0,0-.207.009c-.034,0-.068.008-.1.012l-.1.016a4.024,4.024,0,0,0-.4.093l-.1.028-.1.031L.538.253.489.27.392.3C.327.326.263.351.2.372S.068.421,0,.442C.056.4.115.363.175.325S.3.257.36.226l.1-.043L.5.161.553.143l.1-.036.1-.031A1.991,1.991,0,0,1,1.17,0c.035,0,.071,0,.106,0s.071,0,.106.005a.793.793,0,0,1,.207.043" transform="translate(4.701 5.243)" fill="#2f2f2f"/>
+            <path id="Path_184184" data-name="Path 184184" d="M0,.027S.414-.129,1.209.314" transform="translate(9.659 5.417)" fill="#2f2f2f"/>
+            <path id="Path_184185" data-name="Path 184185" d="M0,.05A.516.516,0,0,1,.155.008L.2,0l.04,0H.317A1.314,1.314,0,0,1,.636.054a1.8,1.8,0,0,1,.3.116c.047.024.094.05.141.077s.09.058.133.09C1.158.319,1.11.3,1.061.279L.987.25.914.221C.864.205.816.185.766.169S.667.136.616.123.516.1.466.084L.389.068.313.056.235.047c-.026,0-.052,0-.078,0A.777.777,0,0,0,0,.05" transform="translate(9.659 5.394)" fill="#2f2f2f"/>
+            <path id="Path_184190" data-name="Path 184190" d="M15.82,2.653A1.7,1.7,0,0,1,14.9,2.7a3.315,3.315,0,0,1-2.014-1.617,2.189,2.189,0,0,0-1.5-1.048,4.634,4.634,0,0,0-3.068.985l-.339.253a3.121,3.121,0,0,0-.4-.293A6.167,6.167,0,0,0,6.4.383,3.675,3.675,0,0,0,4.78.128,2.071,2.071,0,0,0,3.294.944,3.329,3.329,0,0,1,1.158,2.371a1.729,1.729,0,0,1-.925-.128L0,2.119l.066.256a2.4,2.4,0,0,0,.491.875,2.878,2.878,0,0,0,2.093.963l.264.014c1.732.078,4.4-.076,5.188-1.646.885,1.468,3.565,1.77,5.133,1.816a2.878,2.878,0,0,0,2.171-.771,2.4,2.4,0,0,0,.568-.827l.089-.249Zm-.583.814a2.647,2.647,0,0,1-1.995.7A12.128,12.128,0,0,1,10.3,3.751,3.074,3.074,0,0,1,8.2,2.263L8.079,2l-.1.275A2.7,2.7,0,0,1,5.812,3.8a11.706,11.706,0,0,1-3.149.185A2.647,2.647,0,0,1,.74,3.107a2.382,2.382,0,0,1-.363-.564,2.115,2.115,0,0,0,.791.061,3.454,3.454,0,0,0,2.31-1.517A1.91,1.91,0,0,1,5.186.351,5.168,5.168,0,0,1,7.8,1.418l.207.219L8.2,1.4l.268-.2A4.49,4.49,0,0,1,11.353.264a1.966,1.966,0,0,1,1.34.944,3.454,3.454,0,0,0,2.164,1.719,2.11,2.11,0,0,0,.793.011,2.381,2.381,0,0,1-.413.529" transform="translate(0 3.442)" fill="#2f2f2f"/>
+          </g>
+          <g id="Group_137329" data-name="Group 137329" transform="translate(-17107.145 -17849.24)">
+            <path id="Path_184174-2" data-name="Path 184174" d="M5.166,2.583A2.583,2.583,0,1,1,2.583,0,2.583,2.583,0,0,1,5.166,2.583" transform="translate(5.793 0.177)" fill="#f4f3f2"/>
+            <path id="Path_184175-2" data-name="Path 184175" d="M2.76,5.519a2.76,2.76,0,1,1,2.76-2.76,2.763,2.763,0,0,1-2.76,2.76m0-5.166A2.406,2.406,0,1,0,5.166,2.76,2.409,2.409,0,0,0,2.76.353" transform="translate(5.616 0)" fill="#2f2f2f"/>
+            <path id="Path_184176-2" data-name="Path 184176" d="M5.166,2.583A2.583,2.583,0,1,1,2.583,0,2.583,2.583,0,0,1,5.166,2.583" transform="translate(13.401 0.177)" fill="#f4f3f2"/>
+            <path id="Path_184177-2" data-name="Path 184177" d="M2.76,5.519A2.76,2.76,0,1,1,5.52,2.76a2.763,2.763,0,0,1-2.76,2.76m0-5.166A2.406,2.406,0,1,0,5.166,2.76,2.409,2.409,0,0,0,2.76.353" transform="translate(13.224 0)" fill="#2f2f2f"/>
+            <path id="Path_184178-2" data-name="Path 184178" d="M2.446,1A1.4,1.4,0,0,0,1.37.354,1.621,1.621,0,0,0,.285.991L0,.782A1.963,1.963,0,0,1,1.364,0,1.719,1.719,0,0,1,2.723.777Z" transform="translate(10.817 1.873)" fill="#2f2f2f"/>
+            <path id="Path_184182-2" data-name="Path 184182" d="M0,0C.185.092.372.172.563.246L.7.3.849.352C.9.368.944.387.993.4l.145.047c.387.124.78.225,1.176.313.2.038.4.083.6.113L3.062.9c.05.008.1.018.151.024l.3.042c.051.007.1.016.151.021L3.818,1l.3.035c.1.014.2.018.306.029s.2.02.307.033c-.1.011-.205.019-.308.026l-.154.01c-.052,0-.1.007-.155.007H3.654c-.052,0-.1-.005-.155-.009l-.31-.022c-.052,0-.1-.01-.154-.016l-.154-.02c-.1-.014-.206-.025-.307-.046L2.268.973A7.29,7.29,0,0,1,1.08.608C.984.568.888.529.8.482L.655.414.518.341A3.392,3.392,0,0,1,0,0" transform="translate(14.66 9.351)" fill="#2f2f2f"/>
+            <path id="Path_184184-2" data-name="Path 184184" d="M0,.04S.631-.2,1.841.478" transform="translate(14.709 8.25)" fill="#2f2f2f"/>
+            <g id="Group_137330" data-name="Group 137330" transform="translate(0.271 5.418)">
+              <path id="Path_184173-2" data-name="Path 184173" d="M19.206,1.567c-2.239-3.5-6.7-.05-6.7-.05l-.5.375c0,.029-.1.144-.1.172.012-.265-4.748-3.631-7.026-.7C2.34,4.649,0,3.4,0,3.4A3.935,3.935,0,0,0,3.774,6.062c2.837.173,7.324-.028,8.276-2.722,1.054,2.38,5.161,2.922,7.839,3a3.935,3.935,0,0,0,4-2.316s-2.444,1.038-4.682-2.458" transform="translate(0 0)" fill="#f4f3f2"/>
+              <path id="Path_184179-2" data-name="Path 184179" d="M8.776,1.037C8.694.972,8.608.913,8.52.856S8.344.745,8.253.694,8.07.595,7.978.549,7.789.461,7.693.423A3.827,3.827,0,0,0,6.5.14,3.138,3.138,0,0,0,4.238.912a4.562,4.562,0,0,0-.437.433c-.138.154-.269.315-.406.475s-.277.318-.431.465c-.038.037-.079.072-.118.108s-.082.069-.123.1-.086.064-.129.1c-.021.016-.044.03-.067.045l-.068.043a2.634,2.634,0,0,1-.582.264c-.051.015-.1.032-.153.044l-.155.035c-.052.011-.1.018-.157.027l-.078.013-.079.008A5.228,5.228,0,0,1,0,3.033,6.008,6.008,0,0,0,1.246,2.99a2.853,2.853,0,0,0,1.147-.418,3.041,3.041,0,0,0,.473-.388c.145-.145.28-.3.412-.462A7.425,7.425,0,0,1,4.132.789,3.311,3.311,0,0,1,5.241.158,3.066,3.066,0,0,1,6.505.014,3.46,3.46,0,0,1,7.131.13a4.1,4.1,0,0,1,.594.22,4.425,4.425,0,0,1,.552.305,3.767,3.767,0,0,1,.5.381" transform="translate(1.968 1.226)" fill="#2f2f2f"/>
+              <path id="Path_184180-2" data-name="Path 184180" d="M0,1.078A5.128,5.128,0,0,1,.536.721a6.189,6.189,0,0,1,.574-.3A4.931,4.931,0,0,1,2.35.047a3.327,3.327,0,0,1,1.3.038,2.868,2.868,0,0,1,1.166.6,3.466,3.466,0,0,1,.458.471l.2.255c.033.042.064.085.1.126l.1.124c.066.084.137.163.206.243.034.041.071.079.107.118s.071.079.108.117c.075.075.147.153.225.225.038.037.076.074.115.11l.118.106a4.529,4.529,0,0,0,1.052.707,2.789,2.789,0,0,0,.6.205,1.989,1.989,0,0,0,.316.043,1.235,1.235,0,0,0,.319-.018,1.246,1.246,0,0,1-.319.042A2,2,0,0,1,8.2,3.535a2.319,2.319,0,0,1-.317-.07,3.143,3.143,0,0,1-.307-.107A3.819,3.819,0,0,1,7,3.058a5.3,5.3,0,0,1-.525-.383c-.168-.137-.325-.286-.479-.439-.038-.038-.075-.078-.112-.117S5.807,2.041,5.771,2c-.071-.081-.145-.16-.214-.244s-.139-.166-.2-.251l-.2-.252a3.331,3.331,0,0,0-.44-.447,2.736,2.736,0,0,0-1.1-.573A2.965,2.965,0,0,0,3,.143c-.1,0-.21,0-.315,0s-.21.014-.315.027A4.638,4.638,0,0,0,1.747.3a5.61,5.61,0,0,0-.6.2C.943.576.749.665.558.761Q.415.833.275.912C.182.965.089,1.019,0,1.078" transform="translate(12.865 1.279)" fill="#2f2f2f"/>
+              <path id="Path_184181-2" data-name="Path 184181" d="M4.663,0A4.513,4.513,0,0,1,4.15.337c-.178.1-.361.2-.548.28a7.5,7.5,0,0,1-1.159.416c-.1.025-.2.051-.3.073s-.2.042-.3.061l-.152.025L1.611,1.2l-.077.009-.153.019-.154.014A5.348,5.348,0,0,1,0,1.207c.2-.017.406-.028.608-.052s.4-.049.6-.079.4-.07.593-.11C1.9.943,2,.923,2.094.9s.195-.048.292-.073C2.775.719,3.159.6,3.538.46,3.727.391,3.916.32,4.1.242S4.477.085,4.663,0" transform="translate(5.704 3.708)" fill="#2f2f2f"/>
+              <path id="Path_184183-2" data-name="Path 184183" d="M2.42.073a2.266,2.266,0,0,0-.315.014C2.053.091,2,.1,1.95.106L1.8.13a6.11,6.11,0,0,0-.6.142l-.15.043L.894.363.819.386.745.412.6.462C.5.5.4.534.3.567S.1.642,0,.673C.086.61.176.553.266.5S.452.391.548.344L.694.278.768.246.843.217.994.162c.051-.017.1-.031.154-.047A3.038,3.038,0,0,1,1.782,0c.054,0,.108,0,.162,0S2.051,0,2.1.008A1.206,1.206,0,0,1,2.42.073" transform="translate(6.887 2.568)" fill="#2f2f2f"/>
+              <path id="Path_184185-2" data-name="Path 184185" d="M0,.076A.786.786,0,0,1,.237.011.618.618,0,0,1,.3.005L.36,0C.4,0,.442,0,.483,0A2,2,0,0,1,.969.083,2.74,2.74,0,0,1,1.425.26c.072.037.144.077.214.117s.136.088.2.137C1.764.486,1.69.455,1.616.424L1.5.381,1.392.337c-.076-.025-.15-.056-.225-.08S1.016.207.939.187.786.147.709.127L.593.1.476.085C.437.079.4.077.358.071S.279.064.24.064A1.184,1.184,0,0,0,0,.076" transform="translate(14.439 2.796)" fill="#2f2f2f"/>
+            </g>
+            <path id="Path_184190-2" data-name="Path 184190" d="M24.091,4.04a2.587,2.587,0,0,1-1.4.071,5.048,5.048,0,0,1-3.066-2.462,3.333,3.333,0,0,0-2.279-1.6c-2.207-.383-4.575,1.424-4.672,1.5l-.517.385a4.78,4.78,0,0,0-.6-.446A9.394,9.394,0,0,0,9.742.583,5.6,5.6,0,0,0,7.28.195,3.154,3.154,0,0,0,5.017,1.438,5.07,5.07,0,0,1,1.763,3.611,2.634,2.634,0,0,1,.355,3.417L0,3.227l.1.39A3.654,3.654,0,0,0,.848,4.949,4.383,4.383,0,0,0,4.035,6.416q.195.012.4.021c2.638.119,6.7-.116,7.9-2.507,1.347,2.236,5.429,2.695,7.818,2.765a4.382,4.382,0,0,0,3.306-1.173,3.658,3.658,0,0,0,.865-1.26l.135-.379ZM23.2,5.28a4.031,4.031,0,0,1-3.037,1.062,18.472,18.472,0,0,1-4.483-.63,4.682,4.682,0,0,1-3.2-2.266L12.3,3.04l-.148.419c-.4,1.131-1.511,1.912-3.3,2.323a17.828,17.828,0,0,1-4.795.282A4.03,4.03,0,0,1,1.127,4.732a3.626,3.626,0,0,1-.553-.859,3.221,3.221,0,0,0,1.2.092A5.26,5.26,0,0,0,5.3,1.655,2.909,2.909,0,0,1,7.9.534,7.868,7.868,0,0,1,11.879,2.16l.315.333.286-.355.409-.3c.023-.018,2.346-1.789,4.4-1.432a2.994,2.994,0,0,1,2.041,1.438,5.259,5.259,0,0,0,3.295,2.618,3.214,3.214,0,0,0,1.208.017,3.63,3.63,0,0,1-.629.806" transform="translate(0 5.241)" fill="#2f2f2f"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="18" height="18" viewBox="0 0 18 18">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectangle_17790" data-name="Rectangle 17790" width="18" height="18" fill="#fff" stroke="#707070" stroke-width="1"/>
+    </clipPath>
+  </defs>
+  <g id="login" clip-path="url(#clip-path)">
+    <g id="logout" transform="translate(0 0.783)">
+      <g id="Group_26067" data-name="Group 26067" transform="translate(5.218 6.294)">
+        <g id="Group_26066" data-name="Group 26066">
+          <path id="Path_8374" data-name="Path 8374" d="M6.632,10.142,8.548,8.792a.525.525,0,0,1,.827.429v.826h9.2a.525.525,0,0,1,0,1.049h-9.2v.826a.525.525,0,0,1-.827.429L6.632,11A.526.526,0,0,1,6.632,10.142Z" transform="translate(-6.411 -8.695)"/>
+        </g>
+      </g>
+      <g id="Group_26069" data-name="Group 26069">
+        <g id="Group_26068" data-name="Group 26068">
+          <path id="Path_8375" data-name="Path 8375" d="M15.055,12.5a.525.525,0,0,0-.717.191,7.121,7.121,0,1,1,0-7.12.525.525,0,1,0,.908-.525,8.17,8.17,0,1,0,0,8.171A.525.525,0,0,0,15.055,12.5Z" transform="translate(0 -0.962)"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

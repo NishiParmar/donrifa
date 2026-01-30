@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="270" height="261.436" viewBox="0 0 270 261.436">
+  <defs>
+    <linearGradient id="linear-gradient" x1="0.5" y1="0.034" x2="0.5" y2="0.947" gradientUnits="objectBoundingBox">
+      <stop offset="0.005" stop-color="#edf6ff"/>
+      <stop offset="1" stop-color="#bfe8f9"/>
+    </linearGradient>
+    <clipPath id="clip-path">
+      <path id="Path_104175" data-name="Path 104175" d="M459.787,147.691a84.664,84.664,0,0,0-82.97-3.058A91.393,91.393,0,0,0,341.192,177.4c-28.953,45.637-8.329,69.26-27.446,108.264-24.563,50.116-19.709,94.521,39.753,102.005,52.428,6.6,79.416-25.914,128.994-16.585,62.335,11.73,90.569-54.973,59.234-91.147-34.921-40.316-35.056-53.163-51.907-94.923C484.654,172.21,470.521,154.3,459.787,147.691Z" transform="translate(-299.831 -135.237)" fill="none"/>
+    </clipPath>
+  </defs>
+  <g id="location" transform="translate(-825 -306.061)">
+    <g id="Group_38083" data-name="Group 38083" transform="translate(534.377 164.499)">
+      <path id="Path_104172" data-name="Path 104172" d="M459.787,147.691a84.664,84.664,0,0,0-82.97-3.058A91.393,91.393,0,0,0,341.192,177.4c-28.953,45.637-8.329,69.26-27.446,108.264-24.563,50.116-19.709,94.521,39.753,102.005,52.428,6.6,79.416-25.914,128.994-16.585,62.335,11.73,90.569-54.973,59.234-91.147-34.921-40.316-35.056-53.163-51.907-94.923C484.654,172.21,470.521,154.3,459.787,147.691Z" transform="translate(5.69 6.324)" fill="url(#linear-gradient)"/>
+      <g id="Group_38082" data-name="Group 38082" transform="translate(305.521 141.562)">
+        <g id="Group_38081" data-name="Group 38081" clip-path="url(#clip-path)">
+          <g id="Group_38080" data-name="Group 38080" transform="translate(-21.598 32.175)">
+            <path id="Path_104173" data-name="Path 104173" d="M462.962,270.765V163.176H424.384V270.765H351.823v58.6H461.439v.223h28.483V270.765Zm-5.013-43.21H429.4v-2.914h28.553Zm0-5.822H429.4v-2.914h28.553Zm0-5.82H429.4V213h28.553Zm0-5.822H429.4v-2.908h28.553Zm0-5.815H429.4v-2.912h28.553Zm0-5.822H429.4v-2.912h28.553Zm0-5.82H429.4v-2.908h28.553Zm0-5.822H429.4v-2.906h28.553Zm0-5.82H429.4v-2.908h28.553Zm0-5.815H429.4v-2.914h28.553Zm0-5.82H429.4v-2.909h28.553Z" transform="translate(-246.101 -150.146)" fill="#b0dff4"/>
+            <path id="Path_104174" data-name="Path 104174" d="M563.79,268.76V166.755h-4.6v-10.32H525.1v10.32h-4.569V294.991h-33.37V236.918H438.571v76.2H415.094v-136.5H367.227V281.494h-5.618V219.065h-8.658l-24.139-12.748v12.748h-5.28v77.1H311.812V191.753H299.958v-36.63h-1.623v36.63H286.482V323.588H595.207V268.76Zm-254.835-9.915H289.4v-2.268h19.557Zm0-5.25H289.4v-2.268h19.557Zm0-5.258H289.4v-2.268h19.557Zm0-5.25H289.4v-2.268h19.557Zm0-5.25H289.4v-2.268h19.557Zm0-5.258H289.4v-2.268h19.557Zm0-5.25H289.4v-2.268h19.557Zm0-5.25H289.4v-2.27h19.557Zm0-5.259H289.4v-2.268h19.557Zm0-5.25H289.4V209.3h19.557Zm0-5.25H289.4v-2.27h19.557Zm0-5.258H289.4v-2.27h19.557Zm0-5.252H289.4v-2.268h19.557Zm68.584,31.27h-5.825V221.26h5.825Zm0-9.7h-5.825v-5.823h5.825Zm0-9.708h-5.825v-5.817h5.825Zm0-9.7h-5.825v-5.823h5.825Zm0-9.708h-5.825v-5.825h5.825ZM388.6,227.076h-5.817V221.26H388.6Zm0-9.7h-5.817v-5.823H388.6Zm0-9.708h-5.817v-5.817H388.6Zm0-9.7h-5.817v-5.823H388.6Zm0-9.708h-5.817v-5.825H388.6Zm11.067,38.818h-5.823V221.26h5.823Zm0-9.7h-5.823v-5.823h5.823Zm0-9.708h-5.823v-5.817h5.823Zm0-9.7h-5.823v-5.823h5.823Zm0-9.708h-5.823v-5.825h5.823Zm11.059,38.818h-5.815V221.26h5.815Zm0-9.7h-5.815v-5.823h5.815Zm0-9.708h-5.815v-5.817h5.815Zm0-9.7h-5.815v-5.823h5.815Zm159.118,118.8H563.79v-6.051h6.051Zm0-12.117H563.79V298.6h6.051Zm0-12.117H563.79v-6.051h6.051Zm0-12.117H563.79v-6.051h6.051Zm11.227,36.352h-6.05v-6.051h6.05Zm0-12.117h-6.05V298.6h6.05Zm0-12.117h-6.05v-6.051h6.05Zm0-12.117h-6.05v-6.051h6.05ZM592.3,316.766H586.24v-6.051H592.3Zm0-12.117H586.24V298.6H592.3Zm0-12.117H586.24v-6.051H592.3Zm0-12.117H586.24v-6.051H592.3Z" transform="translate(-286.482 -155.123)" fill="#bae5f7"/>
+            <g id="Group_38079" data-name="Group 38079" transform="translate(85.232 27.311)">
+              <rect id="Rectangle_22671" data-name="Rectangle 22671" width="5.824" height="5.824" transform="translate(33.19 116.461)" fill="#edf6ff"/>
+              <rect id="Rectangle_22672" data-name="Rectangle 22672" width="5.824" height="5.824" transform="translate(0 126.166)" fill="#edf6ff"/>
+              <rect id="Rectangle_22673" data-name="Rectangle 22673" width="5.824" height="5.824" transform="translate(11.063 126.166)" fill="#edf6ff"/>
+              <rect id="Rectangle_22674" data-name="Rectangle 22674" width="5.824" height="5.824" transform="translate(22.127 126.166)" fill="#edf6ff"/>
+              <rect id="Rectangle_22675" data-name="Rectangle 22675" width="5.824" height="5.824" transform="translate(33.19 126.166)" fill="#edf6ff"/>
+              <rect id="Rectangle_22676" data-name="Rectangle 22676" width="5.824" height="5.824" transform="translate(33.19 19.413)" fill="#edf6ff"/>
+              <rect id="Rectangle_22677" data-name="Rectangle 22677" width="5.824" height="5.824" transform="translate(0 29.118)" fill="#edf6ff"/>
+              <rect id="Rectangle_22678" data-name="Rectangle 22678" width="5.824" height="5.824" transform="translate(11.063 29.118)" fill="#edf6ff"/>
+              <rect id="Rectangle_22679" data-name="Rectangle 22679" width="5.824" height="5.824" transform="translate(22.127 29.118)" fill="#edf6ff"/>
+              <rect id="Rectangle_22680" data-name="Rectangle 22680" width="5.824" height="5.824" transform="translate(33.19 29.118)" fill="#edf6ff"/>
+              <rect id="Rectangle_22681" data-name="Rectangle 22681" width="5.824" height="5.824" transform="translate(0 38.823)" fill="#edf6ff"/>
+              <rect id="Rectangle_22682" data-name="Rectangle 22682" width="5.824" height="5.824" transform="translate(11.063 38.823)" fill="#edf6ff"/>
+              <rect id="Rectangle_22683" data-name="Rectangle 22683" width="5.824" height="5.824" transform="translate(22.127 38.823)" fill="#edf6ff"/>
+              <rect id="Rectangle_22684" data-name="Rectangle 22684" width="5.824" height="5.824" transform="translate(33.19 38.823)" fill="#edf6ff"/>
+              <rect id="Rectangle_22685" data-name="Rectangle 22685" width="5.824" height="5.824" transform="translate(0 48.528)" fill="#edf6ff"/>
+              <rect id="Rectangle_22686" data-name="Rectangle 22686" width="5.824" height="5.824" transform="translate(11.063 48.528)" fill="#edf6ff"/>
+              <rect id="Rectangle_22687" data-name="Rectangle 22687" width="5.824" height="5.824" transform="translate(22.127 48.528)" fill="#edf6ff"/>
+              <rect id="Rectangle_22688" data-name="Rectangle 22688" width="5.824" height="5.824" transform="translate(33.19 48.528)" fill="#edf6ff"/>
+              <rect id="Rectangle_22689" data-name="Rectangle 22689" width="5.824" height="5.824" transform="translate(0 58.232)" fill="#edf6ff"/>
+              <rect id="Rectangle_22690" data-name="Rectangle 22690" width="5.824" height="5.824" transform="translate(11.063 58.232)" fill="#edf6ff"/>
+              <rect id="Rectangle_22691" data-name="Rectangle 22691" width="5.824" height="5.824" transform="translate(22.127 58.232)" fill="#edf6ff"/>
+              <rect id="Rectangle_22692" data-name="Rectangle 22692" width="5.824" height="5.824" transform="translate(33.19 58.232)" fill="#edf6ff"/>
+              <rect id="Rectangle_22693" data-name="Rectangle 22693" width="5.824" height="5.824" transform="translate(0 67.937)" fill="#edf6ff"/>
+              <rect id="Rectangle_22694" data-name="Rectangle 22694" width="5.824" height="5.824" transform="translate(11.063 67.937)" fill="#edf6ff"/>
+              <rect id="Rectangle_22695" data-name="Rectangle 22695" width="5.824" height="5.824" transform="translate(22.127 67.937)" fill="#edf6ff"/>
+              <rect id="Rectangle_22696" data-name="Rectangle 22696" width="5.824" height="5.824" transform="translate(33.19 67.937)" fill="#edf6ff"/>
+              <rect id="Rectangle_22697" data-name="Rectangle 22697" width="5.824" height="5.824" transform="translate(0 77.642)" fill="#edf6ff"/>
+              <rect id="Rectangle_22698" data-name="Rectangle 22698" width="5.824" height="5.824" transform="translate(11.063 77.642)" fill="#edf6ff"/>
+              <rect id="Rectangle_22699" data-name="Rectangle 22699" width="5.824" height="5.824" transform="translate(22.127 77.642)" fill="#edf6ff"/>
+              <rect id="Rectangle_22700" data-name="Rectangle 22700" width="5.824" height="5.824" transform="translate(33.19 77.642)" fill="#edf6ff"/>
+              <rect id="Rectangle_22701" data-name="Rectangle 22701" width="5.824" height="5.824" transform="translate(0 87.347)" fill="#edf6ff"/>
+              <rect id="Rectangle_22702" data-name="Rectangle 22702" width="5.824" height="5.824" transform="translate(11.063 87.347)" fill="#edf6ff"/>
+              <rect id="Rectangle_22703" data-name="Rectangle 22703" width="5.824" height="5.824" transform="translate(22.127 87.347)" fill="#edf6ff"/>
+              <rect id="Rectangle_22704" data-name="Rectangle 22704" width="5.824" height="5.824" transform="translate(33.19 87.347)" fill="#edf6ff"/>
+              <rect id="Rectangle_22705" data-name="Rectangle 22705" width="5.824" height="5.824" transform="translate(0 97.052)" fill="#edf6ff"/>
+              <rect id="Rectangle_22706" data-name="Rectangle 22706" width="5.824" height="5.824" transform="translate(11.063 97.052)" fill="#edf6ff"/>
+              <rect id="Rectangle_22707" data-name="Rectangle 22707" width="5.824" height="5.824" transform="translate(22.127 97.052)" fill="#edf6ff"/>
+              <rect id="Rectangle_22708" data-name="Rectangle 22708" width="5.824" height="5.824" transform="translate(33.19 97.052)" fill="#edf6ff"/>
+              <rect id="Rectangle_22709" data-name="Rectangle 22709" width="5.824" height="5.824" transform="translate(0 106.756)" fill="#edf6ff"/>
+              <rect id="Rectangle_22710" data-name="Rectangle 22710" width="5.824" height="5.824" transform="translate(11.063 106.756)" fill="#edf6ff"/>
+              <rect id="Rectangle_22711" data-name="Rectangle 22711" width="5.824" height="5.824" transform="translate(22.127 106.756)" fill="#edf6ff"/>
+              <rect id="Rectangle_22712" data-name="Rectangle 22712" width="5.824" height="5.824" transform="translate(33.19 106.756)" fill="#edf6ff"/>
+              <rect id="Rectangle_22713" data-name="Rectangle 22713" width="5.824" height="5.824" transform="translate(0 116.461)" fill="#edf6ff"/>
+              <rect id="Rectangle_22714" data-name="Rectangle 22714" width="5.824" height="5.824" transform="translate(11.063 116.461)" fill="#edf6ff"/>
+              <rect id="Rectangle_22715" data-name="Rectangle 22715" width="5.824" height="5.824" transform="translate(22.127 116.461)" fill="#edf6ff"/>
+              <rect id="Rectangle_22716" data-name="Rectangle 22716" width="5.824" height="5.824" fill="#edf6ff"/>
+              <rect id="Rectangle_22717" data-name="Rectangle 22717" width="5.824" height="5.824" transform="translate(11.063)" fill="#edf6ff"/>
+              <rect id="Rectangle_22718" data-name="Rectangle 22718" width="5.824" height="5.824" transform="translate(22.127)" fill="#edf6ff"/>
+              <rect id="Rectangle_22719" data-name="Rectangle 22719" width="5.824" height="5.824" transform="translate(0 9.708)" fill="#edf6ff"/>
+              <rect id="Rectangle_22720" data-name="Rectangle 22720" width="5.824" height="5.824" transform="translate(11.063 9.708)" fill="#edf6ff"/>
+              <rect id="Rectangle_22721" data-name="Rectangle 22721" width="5.824" height="5.824" transform="translate(22.127 9.708)" fill="#edf6ff"/>
+              <rect id="Rectangle_22722" data-name="Rectangle 22722" width="5.824" height="5.824" transform="translate(33.19 9.708)" fill="#edf6ff"/>
+              <rect id="Rectangle_22723" data-name="Rectangle 22723" width="5.824" height="5.824" transform="translate(0 19.413)" fill="#edf6ff"/>
+              <rect id="Rectangle_22724" data-name="Rectangle 22724" width="5.824" height="5.824" transform="translate(11.063 19.413)" fill="#edf6ff"/>
+              <rect id="Rectangle_22725" data-name="Rectangle 22725" width="5.824" height="5.824" transform="translate(22.127 19.413)" fill="#edf6ff"/>
+            </g>
+          </g>
+        </g>
+      </g>
+      <path id="Path_104176" data-name="Path 104176" d="M424.147,178.207s3.906,19.588,14.018,31.925c18.5,22.565,41.05,19.618,33.355,0-5.39-13.74-7.737-1.421-22.285-46.082C442.4,143.064,418.665,153.7,424.147,178.207Z" transform="translate(82.015 17.205)" fill="#edf6ff"/>
+      <path id="Path_104177" data-name="Path 104177" d="M320.98,186.393c2.006,11.729-.291,34.247-2.448,50.158s-8.2,31.168-14.132,33.112-13.483-3.45-7.55-20.439-7.017-34.787-2.158-56.63S317.749,167.516,320.98,186.393Z" transform="translate(1.825 30.292)" fill="#edf6ff"/>
+      <circle id="Ellipse_625" data-name="Ellipse 625" cx="14.292" cy="14.292" r="14.292" transform="translate(479.598 380.671) rotate(-38.641)" fill="#cfeeff"/>
+      <circle id="Ellipse_626" data-name="Ellipse 626" cx="14.292" cy="14.292" r="14.292" transform="translate(430.61 162.481)" fill="#cfeeff"/>
+      <circle id="Ellipse_627" data-name="Ellipse 627" cx="4.779" cy="4.779" r="4.779" transform="translate(542.099 258.04)" fill="#cfeeff"/>
+      <path id="Path_104179" data-name="Path 104179" d="M300.181,246.371a4.779,4.779,0,1,1-4.78-4.778A4.778,4.778,0,0,1,300.181,246.371Z" transform="translate(0 72.053)" fill="#cfeeff"/>
+    </g>
+    <g id="Group_52187" data-name="Group 52187" transform="translate(15 -15)">
+      <circle id="Ellipse_852" data-name="Ellipse 852" cx="36.5" cy="36.5" r="36.5" transform="translate(1007 489)" fill="#f55656"/>
+      <path id="Path_126346" data-name="Path 126346" d="M266.029,238.854l-.044.044c-.353.359-.707.707-1.06,1.06l-11.313,11.313,12.417,12.417a1.655,1.655,0,1,1-2.341,2.341l-.044-.044c-.359-.353-.707-.707-1.06-1.06l-11.313-11.313-12.417,12.417a1.655,1.655,0,1,1-2.341-2.341l.044-.044c.353-.359.707-.707,1.06-1.06l11.313-11.313-12.417-12.417a1.655,1.655,0,1,1,2.341-2.341l.044.044c.359.353.707.707,1.06,1.06l11.313,11.313,12.417-12.417a1.655,1.655,0,1,1,2.341,2.341Z" transform="translate(791.965 273.965)" fill="#fff"/>
+    </g>
+  </g>
+</svg>

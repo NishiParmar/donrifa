@@ -1,0 +1,43 @@
+export const groupByArray = (array = [], key) => {
+  // Return the end result
+  return array.reduce((result, currentValue) => {
+    // If an array already present for key, push it to the array. Else create an array and push the object
+    (result[currentValue[key]] = result[currentValue[key]] || []).push(
+      currentValue
+    );
+    // Return the current iteration `result` value, this will be taken as next iteration `result` value and accumulate
+    return result;
+  }, {}); // empty object is the initial value for result object
+};
+
+export const groupByArrayMeat = (array = [], key) => {
+  // Return the end result
+  return array.reduce((result, currentValue) => {
+    // If an array already present for key, push it to the array. Else create an array and push the object
+    (result[currentValue[key]] = result[currentValue[key]] || []).push(
+      currentValue
+    );
+    // Return the current iteration `result` value, this will be taken as next iteration `result` value and accumulate
+    return result;
+  }, {}); // empty object is the initial value for result object
+};
+
+export const getSlotProduct = (slotId = "", products = []) => {
+  const index =
+    products &&
+    products.filter((data, index) => {
+      return data && data[0].fullFillMentCenterId == slotId;
+    });
+
+  return index && index[0];
+};
+
+export const getSlotProductMeat = (slotId = "", products = []) => {
+  const index =
+    products &&
+    products.filter((data, index) => {
+      return data && data[0].deliverySlotId == slotId;
+    });
+
+  return index && index[0];
+};

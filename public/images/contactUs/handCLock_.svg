@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="93.934" height="93.933" viewBox="0 0 93.934 93.933">
+  <defs>
+    <filter id="Ellipse_10" x="0" y="0" width="93.934" height="93.933" filterUnits="userSpaceOnUse">
+      <feOffset dx="1" dy="1" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="7.5" result="blur"/>
+      <feFlood flood-color="#eda076" flood-opacity="0.18"/>
+      <feComposite operator="in" in2="blur"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+  </defs>
+  <g id="Group_57516" data-name="Group 57516" transform="translate(-3538.5 -122.5)">
+    <g id="Group_51268" data-name="Group 51268" transform="translate(3560 144)">
+      <g transform="matrix(1, 0, 0, 1, -21.5, -21.5)" filter="url(#Ellipse_10)">
+        <circle id="Ellipse_10-2" data-name="Ellipse 10" cx="24.467" cy="24.467" r="24.467" transform="translate(21.5 21.5)" fill="#fff"/>
+      </g>
+      <g id="Group_54453" data-name="Group 54453" transform="translate(12 12)">
+        <path id="Path_127674" data-name="Path 127674" d="M6.591,44.164c1.474.839,5.328,2.929,7.158,2.929.042,0,.082,0,.122,0,3.224-.18,10.824-5.489,11.327-5.843a1.594,1.594,0,0,0-1.5-2.811l-4.69,2.25a1.625,1.625,0,0,0-1.627-1.575H14.688a7.561,7.561,0,0,0-4.574-1.886c-1.519-.036-2.883-.046-3.523-.049v-.764H2v8.8H6.591Zm0-6.214c.639,0,2,.013,3.5.049a6.8,6.8,0,0,1,4.188,1.788.387.387,0,0,0,.258.1h2.84a.85.85,0,0,1,.853.844.833.833,0,0,1-.129.446l-.012.019a.855.855,0,0,1-.712.38H11.895a.387.387,0,0,0,0,.774h5.486a1.63,1.63,0,0,0,1.3-.647l5.351-2.567a.827.827,0,0,1,.8.046.8.8,0,0,1,.383.69.818.818,0,0,1-.421.712l-.034.022c-.079.055-7.895,5.544-10.939,5.713-1.546.083-5.574-2.071-7.236-3.045Zm-.775,6.49H2.774V37.186H5.817Z" transform="translate(-2 -23.091)" fill="#B68150"/>
+        <path id="Path_127675" data-name="Path 127675" d="M6.858,52.551a.677.677,0,1,0-.677-.681A.679.679,0,0,0,6.858,52.551Z" transform="translate(-4.562 -32.153)" fill="#B68150"/>
+        <path id="Path_127676" data-name="Path 127676" d="M21.671,15.035a6.522,6.522,0,1,0-6.522-6.522A6.529,6.529,0,0,0,21.671,15.035Zm0-12.269a5.748,5.748,0,1,1-5.748,5.748A5.754,5.754,0,0,1,21.671,2.766Z" transform="translate(-10.06 -1.992)" fill="#B68150"/>
+        <path id="Path_127677" data-name="Path 127677" d="M31.33,5.711a.423.423,0,1,0-.423-.423A.423.423,0,0,0,31.33,5.711Z" transform="translate(-19.719 -3.753)" fill="#B68150"/>
+        <path id="Path_127678" data-name="Path 127678" d="M31.33,30.635a.423.423,0,1,0,0,.846A.424.424,0,0,0,31.33,30.635Z" transform="translate(-19.719 -19.549)" fill="#B68150"/>
+        <path id="Path_127679" data-name="Path 127679" d="M22.523,9.383a.424.424,0,0,0,0-.6.466.466,0,0,0-.593,0,.423.423,0,1,0,.6.6Z" transform="translate(-14.138 -6.09)" fill="#B68150"/>
+        <path id="Path_127680" data-name="Path 127680" d="M40.739,27.585a.423.423,0,1,0-.6,0A.423.423,0,0,0,40.739,27.585Z" transform="translate(-25.305 -17.236)" fill="#B68150"/>
+        <path id="Path_127681" data-name="Path 127681" d="M18.446,17.749a.423.423,0,1,0,.423.423A.424.424,0,0,0,18.446,17.749Z" transform="translate(-11.821 -11.651)" fill="#B68150"/>
+        <path id="Path_127682" data-name="Path 127682" d="M44.214,18.6a.423.423,0,1,0-.423-.423A.423.423,0,0,0,44.214,18.6Z" transform="translate(-27.617 -11.651)" fill="#B68150"/>
+        <path id="Path_127683" data-name="Path 127683" d="M21.919,26.986a.423.423,0,1,0,.6,0A.426.426,0,0,0,21.919,26.986Z" transform="translate(-14.136 -17.235)" fill="#B68150"/>
+        <path id="Path_127684" data-name="Path 127684" d="M40.739,9.364a.423.423,0,1,0-.595,0A.423.423,0,0,0,40.739,9.364Z" transform="translate(-25.305 -6.067)" fill="#B68150"/>
+        <path id="Path_127685" data-name="Path 127685" d="M25.366,15.48l1.812-1.812v2.155a.387.387,0,0,0,.774,0v-2.4a.779.779,0,0,0,.371-.9l.354-.354a.387.387,0,1,0-.547-.547l-.178.178V9.212a.387.387,0,1,0-.774,0V12.05a.781.781,0,0,0-.373.9l-1.986,1.986a.387.387,0,0,0,.547.547Z" transform="translate(-15.918 -6.18)" fill="#B68150"/>
+      </g>
+    </g>
+  </g>
+</svg>

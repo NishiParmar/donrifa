@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="20" height="21" viewBox="0 0 20 21">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectangle_17784" data-name="Rectangle 17784" width="20" height="21" transform="translate(0 -1.166)" fill="#040404"/>
+    </clipPath>
+  </defs>
+  <g id="manage_address" data-name="manage address" transform="translate(0 1.166)" clip-path="url(#clip-path)">
+    <g id="house" transform="translate(0 2.069)">
+      <path id="Path_8356" data-name="Path 8356" d="M19.124,11.666,16.066,9.36V8.434a.4.4,0,0,0-.161-.323L9.886,3.572a.4.4,0,0,0-.487,0L3.38,8.111a.4.4,0,0,0-.161.323V9.36L.161,11.666A.4.4,0,0,0,0,11.989v4.087a.4.4,0,0,0,.4.4H18.88a.4.4,0,0,0,.4-.4V11.989a.4.4,0,0,0-.161-.323ZM10.08,15.671H9.205V13.632h.875v2.039Zm.809,0V13.228a.4.4,0,0,0-.4-.4H8.8a.4.4,0,0,0-.4.4v2.444H4.028V8.635L9.643,4.4l5.615,4.234v7.036H10.889ZM.809,12.191l2.41-1.817v5.3H.809Zm17.667,3.481h-2.41v-5.3l2.41,1.817Z" transform="translate(0 -1.371)" fill="#040404"/>
+      <path id="Path_8357" data-name="Path 8357" d="M.648,9.426,9.643,2.644l8.994,6.783a.4.4,0,1,0,.487-.646L9.886,1.814a.4.4,0,0,0-.487,0L.161,8.78a.4.4,0,0,0,.487.646Z" transform="translate(0 -1.732)" fill="#040404"/>
+    </g>
+  </g>
+</svg>

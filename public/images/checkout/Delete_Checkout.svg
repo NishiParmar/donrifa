@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="38" height="38" viewBox="0 0 38 38">
+  <g id="Group_37070" data-name="Group 37070" transform="translate(-413 -552)">
+    <g id="Ellipse_463" data-name="Ellipse 463" transform="translate(413 552)" fill="red" stroke="#f0f0f0" stroke-width="1">
+      <circle cx="19" cy="19" r="19" stroke="none"/>
+      <circle cx="19" cy="19" r="18.5" fill="none"/>
+    </g>
+    <g id="Group_37069" data-name="Group 37069" transform="translate(425.005 560.636)">
+      <path id="Path_103542" data-name="Path 103542" d="M25.262,23.5H14.454a.545.545,0,0,0-.56.593l1.252,11.664a.726.726,0,0,0,.758.626h7.908a.75.75,0,0,0,.758-.626l1.252-11.664A.545.545,0,0,0,25.262,23.5ZM16.629,34.6a.4.4,0,1,1-.791,0V25.938a.4.4,0,0,1,.791,0Zm2.405,0a.4.4,0,1,1-.791,0V25.938a.4.4,0,0,1,.791,0Zm2.438,0a.4.4,0,1,1-.791,0V25.938a.4.4,0,0,1,.791,0Zm2.405,0a.4.4,0,1,1-.791,0V25.938a.4.4,0,1,1,.791,0Z" transform="translate(-12.906 -16.251)" fill="#fff"/>
+      <path id="Path_103543" data-name="Path 103543" d="M26.888,1.5H21.154A1.062,1.062,0,0,0,20.1,2.554V4.7h1.549V3.049h4.778V4.7h1.549V2.554A1.09,1.09,0,0,0,26.888,1.5Z" transform="translate(-17.069 -1.5)" fill="#fff"/>
+      <path id="Path_103544" data-name="Path 103544" d="M24.047,12.5H11.658c-.428,0-.758.264-.758.56v1.878c0,.3.329.56.758.56H24.047c.428,0,.758-.264.758-.56V13.06C24.8,12.764,24.475,12.5,24.047,12.5Z" transform="translate(-10.9 -8.876)" fill="#fff"/>
+    </g>
+  </g>
+</svg>

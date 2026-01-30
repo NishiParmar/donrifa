@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48">
+  <defs>
+    <filter id="Ellipse_838" x="0" y="0" width="48" height="48" filterUnits="userSpaceOnUse">
+      <feOffset dy="3" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feFlood flood-opacity="0.161"/>
+      <feComposite operator="in" in2="blur"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+  </defs>
+  <g id="edit_icon" transform="translate(17481 1770)">
+    <g transform="matrix(1, 0, 0, 1, -17481, -1770)" filter="url(#Ellipse_838)">
+      <circle id="Ellipse_838-2" data-name="Ellipse 838" cx="15" cy="15" r="15" transform="translate(9 6)" fill="#fff"/>
+    </g>
+    <g id="edit_copy" data-name="edit copy" transform="translate(-17463.982 -1755.52)">
+      <path id="Path_126196" data-name="Path 126196" d="M120.607.87a2.082,2.082,0,0,0-2.944,0l-8.252,8.252a.462.462,0,0,0-.119.2l-1.085,3.918a.462.462,0,0,0,.569.569l3.918-1.085a.462.462,0,0,0,.2-.119l8.252-8.253a2.084,2.084,0,0,0,0-2.944ZM110.419,9.424l6.754-6.754,2.178,2.178L112.6,11.6Zm-.435.873,1.74,1.74-2.407.667ZM120.5,3.7l-.491.491-2.178-2.178.491-.491a1.156,1.156,0,0,1,1.635,0l.543.543A1.158,1.158,0,0,1,120.5,3.7Zm0,0" transform="translate(-108.19 -0.261)" fill="#1b47db" stroke="#1a47db" stroke-width="0.6"/>
+    </g>
+  </g>
+</svg>

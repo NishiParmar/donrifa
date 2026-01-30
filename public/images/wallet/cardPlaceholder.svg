@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="117.879" height="100.275" viewBox="0 0 117.879 100.275">
+  <defs>
+    <linearGradient id="linear-gradient" x1="0.937" y1="0.585" x2="0.209" y2="0.565" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#fc2626"/>
+      <stop offset="1" stop-color="#e85353"/>
+    </linearGradient>
+  </defs>
+  <g id="Group_57511" data-name="Group 57511" transform="translate(21006 23795.346)">
+    <g id="Group_131916" data-name="Group 131916" transform="translate(-21116 -24023.273)">
+      <g id="Group_27734" data-name="Group 27734" transform="translate(110 238.273)">
+        <g id="Group_27733" data-name="Group 27733">
+          <g id="mastercard-3" transform="translate(0 20.282) rotate(-11)">
+            <path id="Path_71853" data-name="Path 71853" d="M92.84,70.952H13.454A13.469,13.469,0,0,1,0,57.5V13.454A13.469,13.469,0,0,1,13.454,0H92.84a13.469,13.469,0,0,1,13.454,13.454V57.5A13.469,13.469,0,0,1,92.84,70.952Z" fill="#B68150"/>
+            <path id="Path_71854" data-name="Path 71854" d="M102.937,21.727H3.357A3.357,3.357,0,0,1,0,18.37V3.357A3.357,3.357,0,0,1,3.357,0h99.58a3.357,3.357,0,0,1,3.357,3.357V18.37A3.357,3.357,0,0,1,102.937,21.727Z" transform="translate(0 16.102)" fill="#fde1da"/>
+            <path id="Path_71855" data-name="Path 71855" d="M17.034,5.224A134.093,134.093,0,0,1,0,9.42v6.065A13.469,13.469,0,0,0,13.454,28.938H92.84a13.469,13.469,0,0,0,13.454-13.454V8.966C86.7.769,48.348-4.434,17.034,5.224Z" transform="translate(0 42.013)" fill="#f86340"/>
+            <circle id="Ellipse_374" data-name="Ellipse 374" cx="3.542" cy="3.542" r="3.542" transform="translate(84.339 48.742)" fill="#b4dcf9"/>
+            <circle id="Ellipse_375" data-name="Ellipse 375" cx="3.542" cy="3.542" r="3.542" transform="translate(74.41 48.742)" fill="#b4dcf9"/>
+            <circle id="Ellipse_376" data-name="Ellipse 376" cx="3.542" cy="3.542" r="3.542" transform="translate(84.339 48.742)" fill="#fde1da"/>
+            <circle id="Ellipse_377" data-name="Ellipse 377" cx="3.542" cy="3.542" r="3.542" transform="translate(74.41 48.742)" fill="#fde1da"/>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g id="_1407355851557740372" data-name="1407355851557740372" transform="translate(-21165.453 -24802.613) rotate(-11)">
+      <path id="Path_171157" data-name="Path 171157" d="M12,1031.4a2.082,2.082,0,0,0-2.031,1.6q-3.908,7.8-7.812,15.6a2.06,2.06,0,0,0,2,2.8H19.844a2.06,2.06,0,0,0,2-2.8q-3.906-7.8-7.813-15.6A2.081,2.081,0,0,0,12,1031.4Z" fill="#fc9177"/>
+      <path id="Path_171158" data-name="Path 171158" d="M12,2A2.23,2.23,0,0,0,9.969,3.625L2.156,19.25a2,2,0,0,0,2,2.75C6.766,22,9.39,22,12,22s5.234,0,7.844,0a2,2,0,0,0,2-2.75L14.031,3.625A2.23,2.23,0,0,0,12,2Z" transform="translate(0 1028.4)" fill="url(#linear-gradient)"/>
+      <path id="Path_171159" data-name="Path 171159" d="M12,8a1,1,0,0,0-1,1l.5,7h1L13,9A1,1,0,0,0,12,8Zm0,9a1,1,0,1,0,1,1A1,1,0,0,0,12,17Z" transform="translate(0 1028.4)" fill="#fff"/>
+    </g>
+  </g>
+</svg>

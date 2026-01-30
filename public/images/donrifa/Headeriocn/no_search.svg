@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="78.038" height="75.45" viewBox="0 0 78.038 75.45">
+  <defs>
+    <radialGradient id="radial-gradient" cx="0.5" cy="0.5" r="0.5" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#2f2f2f"/>
+      <stop offset="1" stop-color="#3eb2fd" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <g id="Group_137346" data-name="Group 137346" transform="translate(17872.324 16824.02)">
+    <ellipse id="Ellipse_348" data-name="Ellipse 348" cx="39.019" cy="3.004" rx="39.019" ry="3.004" transform="translate(-17872.324 -16754.576)" opacity="0.15" fill="url(#radial-gradient)"/>
+    <g id="Group_137545" data-name="Group 137545" transform="translate(-17861.803 -16824.02)">
+      <g id="location-pin" transform="matrix(0.978, -0.208, 0.208, 0.978, 0, 9.545)">
+        <path id="Path_185356" data-name="Path 185356" d="M22.956,56.713S0,42.535,0,22.685A22.822,22.822,0,0,1,22.955,0,22.822,22.822,0,0,1,45.911,22.685c0,20.2-22.955,34.028-22.955,34.028m0-45.911a10.8,10.8,0,1,0,10.8,10.8,10.8,10.8,0,0,0-10.8-10.8" transform="translate(0 2.701)" fill="#c99d03" fill-rule="evenodd"/>
+        <path id="Path_185357" data-name="Path 185357" d="M22.955,32.407a10.8,10.8,0,1,1,10.8-10.8A10.8,10.8,0,0,1,22.955,32.407ZM22.955,0A22.822,22.822,0,0,0,0,22.685c0,19.85,22.956,34.028,22.956,34.028S45.911,42.89,45.911,22.685A22.822,22.822,0,0,0,22.955,0Z" transform="translate(0 0)" fill="#fec900" fill-rule="evenodd"/>
+      </g>
+      <g id="Group_137544" data-name="Group 137544" transform="translate(29.64 32.95)">
+        <circle id="Ellipse_1883" data-name="Ellipse 1883" cx="7.602" cy="7.602" r="7.602" transform="translate(6.891 6.845)" fill="#fff"/>
+        <path id="noun-exclamation-2148146" d="M11.393,0a11.393,11.393,0,1,0,8.056,3.337A11.394,11.394,0,0,0,11.393,0Zm-.876,6.134a.876.876,0,1,1,1.753,0v5.258a.876.876,0,1,1-1.753,0Zm.876,10.954a1.314,1.314,0,1,1,.93-.385A1.315,1.315,0,0,1,11.393,17.089Z" transform="translate(0 5.512) rotate(-14)" fill="#e80000"/>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="53" height="53" viewBox="0 0 53 53">
+  <g id="camera" transform="translate(-58 -171)">
+    <circle id="Ellipse_442" data-name="Ellipse 442" cx="26.5" cy="26.5" r="26.5" transform="translate(58 171)" fill="#f0f4fa"/>
+    <g id="photo_4_" data-name="photo (4)" transform="translate(74 157.478)">
+      <path id="Path_103219" data-name="Path 103219" d="M187.669,199.206a2.64,2.64,0,1,1-3.733,0,2.64,2.64,0,0,1,3.733,0" transform="translate(-175.243 -160.651)" fill="#445f9b"/>
+      <path id="Path_103220" data-name="Path 103220" d="M18.479,33.162H16.655l-1.321-2.64H5.783L4.464,33.163l-1.821,0A2.645,2.645,0,0,0,.007,35.805L0,46.361A2.643,2.643,0,0,0,2.64,49H18.479a2.643,2.643,0,0,0,2.64-2.64V35.8A2.643,2.643,0,0,0,18.479,33.162ZM10.559,45.7a5.28,5.28,0,1,1,5.28-5.28,5.286,5.286,0,0,1-5.28,5.28Z" fill="#445f9b"/>
+    </g>
+  </g>
+</svg>

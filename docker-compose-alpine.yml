@@ -1,0 +1,18 @@
+services:
+  customer-website:
+    container_name: donrifa-customer-website-alpine
+    restart: always
+    build:
+      context: .
+      dockerfile: dockerfile
+    stdin_open: true
+    tty: true
+    env_file: .env
+    ports:
+      - "6070:6060"
+    networks:
+      - donrifa_network  # Use the same network as MongoDB
+
+networks:
+  donrifa_network:
+    external: true  # This connects to the centralized network

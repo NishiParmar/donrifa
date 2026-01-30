@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="53" height="53" viewBox="0 0 53 53">
+  <g id="past" transform="translate(-264 -174)">
+    <circle id="Ellipse_444" data-name="Ellipse 444" cx="26.5" cy="26.5" r="26.5" transform="translate(264 174)" fill="#f0f4fa"/>
+    <g id="surface1" transform="translate(281.75 182.507)">
+      <path id="Path_103223" data-name="Path 103223" d="M854,229.181h3.119L854,226.062Zm0,0" transform="translate(-840.49 -218.9)" fill="#445f9b"/>
+      <path id="Path_103224" data-name="Path 103224" d="M12.563,187.208v-4.262H.25v23.679H17.3V187.681H13.037A.473.473,0,0,1,12.563,187.208Zm-9.472-1.421H6.88v.947H3.091Zm0,5.683h7.577v.947H3.091Zm0,5.683H6.407v.947H3.091Zm1.894,6.63H3.091v-.947H4.986Zm9.472,0H5.933v-.947h8.524Zm0-2.842H3.091v-.947H14.458Zm0-2.841h-7.1v-.947h7.1Zm0-2.841H3.091v-.947H14.458Zm0-2.842H11.616v-.947h2.841Zm0-2.842H3.091v-.947H14.458Zm0,0" transform="translate(0 -176.452)" fill="#445f9b"/>
+    </g>
+  </g>
+</svg>

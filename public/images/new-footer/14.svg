@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="130" height="130" viewBox="0 0 130 130">
+  <g id="Group_52137" data-name="Group 52137" transform="translate(-292 -995)">
+    <g id="Ellipse_10" data-name="Ellipse 10" transform="translate(292 995)" fill="#B68150" stroke="#B68150" stroke-width="1">
+      <circle cx="65" cy="65" r="65" stroke="none"/>
+      <circle cx="65" cy="65" r="64.5" fill="none"/>
+    </g>
+    <g id="Group_25938" data-name="Group 25938" transform="translate(325 1028)">
+      <g id="Group_25937" data-name="Group 25937" transform="translate(0)">
+        <path id="Path_71044" data-name="Path 71044" d="M38.723,40.729H54.418L57.691,35H42Z" transform="translate(1.064 0.521)" fill="#fff"/>
+        <rect id="Rectangle_17375" data-name="Rectangle 17375" width="15.844" height="20.597" transform="translate(39.61 42.779)" fill="#fff"/>
+        <rect id="Rectangle_17376" data-name="Rectangle 17376" width="7.922" height="20.597" transform="translate(57.038 42.779)" fill="#fff"/>
+        <rect id="Rectangle_17377" data-name="Rectangle 17377" width="4.753" height="1.584" transform="translate(34.857)" fill="#fff"/>
+        <rect id="Rectangle_17378" data-name="Rectangle 17378" width="17.428" height="1.584" transform="translate(42.778 31.688)" fill="#fff"/>
+        <path id="Path_71045" data-name="Path 71045" d="M54.723,40.581h5.218l-2.609-4.565Z" transform="translate(3.398 0.67)" fill="#fff"/>
+        <path id="Path_71046" data-name="Path 71046" d="M46.334,30.035v2.028H42.9a1.146,1.146,0,0,0-1.146,1.146v4.274L37.316,45.24a1.293,1.293,0,0,0-.149.573V67.584H28V30.046l6.749-13.51a1.146,1.146,0,0,0,.126-.516V8h4.583v8.021a1.146,1.146,0,0,0,.126.516Z" transform="translate(-0.5 -3.417)" fill="#fff"/>
+        <path id="Path_71047" data-name="Path 71047" d="M28.042,28V64.667H12V28h3.438v4.583h2.292V28Z" transform="translate(-2.833 -0.5)" fill="#fff"/>
+        <path id="Path_71048" data-name="Path 71048" d="M4.868,60.466H9.754L7.311,56.8Z" transform="translate(-3.873 3.701)" fill="#fff"/>
+        <path id="Path_71049" data-name="Path 71049" d="M9.754,28H4.868l2.443,3.663Z" transform="translate(-3.873 -0.5)" fill="#fff"/>
+        <path id="Path_71050" data-name="Path 71050" d="M7.438,34.54a1.146,1.146,0,0,1-.953-.51L4,30.3V61.7L6.484,57.97a1.191,1.191,0,0,1,1.907,0L10.875,61.7V30.3L8.391,34.03A1.146,1.146,0,0,1,7.438,34.54Z" transform="translate(-4 -0.164)" fill="#fff"/>
+        <path id="Path_71051" data-name="Path 71051" d="M25.334,14a9.086,9.086,0,0,0-4.583,1.241A9.15,9.15,0,0,0,7,23.167V27.75H9.292V23.167A6.867,6.867,0,0,1,18.753,16.8a9.13,9.13,0,0,0-2.586,6.366V27.75h2.292V23.167a6.851,6.851,0,0,1,2.292-5.109,6.851,6.851,0,0,1,2.292,5.109V27.75h2.292V23.167A9.13,9.13,0,0,0,22.748,16.8a6.858,6.858,0,0,1,7.4,1.455l1.6-1.636A9.116,9.116,0,0,0,25.334,14Z" transform="translate(-3.562 -2.542)" fill="#fff"/>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,85 @@
+@import "./base.scss";
+
+.footer {
+  padding: 25px 25px;
+  border-top: 1px solid rgb(238, 238, 238);
+  border-bottom: 1px solid rgb(238, 238, 238);
+  margin-bottom: 15px;
+
+  .mainSectionsRow {
+    .list-group-item {
+      border: none;
+      padding: 4px;
+      text-align: left;
+      a {
+        color: $normal_black;
+        font-size: 14px;
+      }
+    }
+  }
+
+  .sectionHeader {
+    text-align: left;
+    margin-bottom: 25px;
+  }
+
+  .leftSection {
+    border-right: 1px solid #eee;
+    min-height: 200px;
+  }
+
+  .centerSection {
+    border-right: 1px solid #eee;
+    min-height: 200px;
+  }
+
+  .rightSection {
+    min-height: 200px;
+  }
+
+  .socialMediaPart {
+    li {
+      a {
+        i {
+          font-size: 24px;
+          margin-right: 6px;
+        }
+      }
+    }
+
+    .fa-facebook-official {
+      &:hover {
+        color: #4267b2;
+      }
+    }
+
+    .fa-twitter-square {
+      &:hover {
+        color: #1da1f2;
+      }
+    }
+
+    .fa-instagram {
+      &:hover {
+        color: #f8ba1a;
+      }
+    }
+
+    .fa-linkedin-square {
+      &:hover {
+        color: #0077b5;
+      }
+    }
+  }
+
+  .appIconsContainer {
+    flex-direction: row;
+  }
+
+  .appImages {
+    margin-bottom: 10px;
+    height: 30px;
+    margin-right: 5px;
+    border-radius: 4px;
+  }
+}

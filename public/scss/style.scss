@@ -1,0 +1,14 @@
+@font-face {
+  font-family: "pedija-bold";
+  src: url("/fonts/Raleway-Bold.ttf");
+}
+@font-face {
+  font-family: "pedija-regular";
+  src: url("/fonts/Raleway-Regular.ttf");
+}
+
+body {
+  font-family: "pedija-regular" !important;
+  font-size: 13px;
+  position: relative;
+}

@@ -1,0 +1,23 @@
+image: circleci/node:14.17.0
+
+options:
+  docker: true
+  size: 2x
+
+pipelines:
+  branches:
+    build/release/staging-dom:
+      - step:
+          name: Zipping and Updating Build
+          script:
+            - rm -rf ./node_modules
+            - rm -rf ./package-lock.json
+            - sudo npm install -g npm@latest
+            - sudo npm install yarn -g --force
+            - sudo yarn install
+            - sudo npm run build
+            - zip -r latestBuildCI.zip .next/
+            - sudo chmod +x ./pipeline-utility/pushBuildStaging.sh
+            - sudo chmod +x ./pipeline-utility/updateBuildStaging.sh
+            - ./pipeline-utility/pushBuildStaging.sh
+            - ./pipeline-utility/updateBuildStaging.sh

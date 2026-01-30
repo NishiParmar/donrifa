@@ -1,0 +1,74 @@
+@import "./base.scss";
+
+.mobileBodySection {
+  padding: 10px 15px;
+}
+
+.mobileView {
+  .bannerImage {
+    height: 160px;
+  }
+
+  .appLogo {
+    margin: auto;
+  }
+}
+
+.cat_img {
+  width: 55px;
+  height: 55px;
+  // box-shadow: 1px 1px 5px 1px rgba(0, 0, 0, 0.26);
+  background: transparent;
+  border-radius: 50%;
+  border: 3px solid #fff;
+}
+
+.Mobile_Products {
+  > .slick-slider.slick-initialized {
+    background: #f7f7f7;
+  }
+}
+
+.mobile-header-shadow {
+  box-shadow: 0px 0px 5px 0px rgba(0, 0, 0, 0.3);
+}
+
+.slick-dots {
+  bottom: 10px;
+}
+
+.slick-dots li {
+  width: 24px;
+  height: 24px;
+  margin: 0 0px;
+}
+
+.slick-dots li button:before {
+  width: 22px;
+  height: 22px;
+  color: #1d1d1d;
+}
+
+.banners > .slick-slider .slick-dots li.slick-active button:before {
+  // opacity: .75;
+  color: #e0c45e !important;
+}
+
+// @media (max-height: 480px) and (min-width: 300px) and (max-width: 600px) {
+//   html {
+//     -webkit-transform: rotate(-90deg);
+//     -moz-transform: rotate(-90deg);
+//     -ms-transform: rotate(-90deg);
+//     -o-transform: rotate(-90deg);
+//     transform: rotate(-90deg);
+//     -webkit-transform-origin: left top;
+//     -moz-transform-origin: left top;
+//     -ms-transform-origin: left top;
+//     -o-transform-origin: left top;
+//     transform-origin: left top;
+//     width: 320px; /*this is the iPhone screen width.*/
+//     position: absolute;
+//     top: 100%;
+//     left: 0;
+//   }
+// }

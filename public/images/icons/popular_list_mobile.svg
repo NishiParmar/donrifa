@@ -1,0 +1,22 @@
+<svg id="Group_51240" data-name="Group 51240" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="63.113" height="63.113" viewBox="0 0 63.113 63.113">
+  <defs>
+    <linearGradient id="linear-gradient" x1="0.052" x2="1.047" y2="0.958" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#f09819"/>
+      <stop offset="1" stop-color="#ff5858"/>
+    </linearGradient>
+    <filter id="Path_107153" x="6.639" y="14.27" width="49.834" height="48.576" filterUnits="userSpaceOnUse">
+      <feOffset dy="7" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feFlood flood-color="#8b06de" flood-opacity="0.314"/>
+      <feComposite operator="in" in2="blur"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+  </defs>
+  <path id="Icon_Men" d="M31.557,0A31.557,31.557,0,1,1,0,31.557,31.557,31.557,0,0,1,31.557,0Z" transform="translate(0 0)" fill="url(#linear-gradient)"/>
+  <g id="star-5" transform="translate(15.639 16.269)">
+    <g transform="matrix(1, 0, 0, 1, -15.64, -16.27)" filter="url(#Path_107153)">
+      <path id="Path_107153-2" data-name="Path 107153" d="M18.682,1.72l2.123,4.3a4.831,4.831,0,0,0,3.638,2.643l4.747.69A3.083,3.083,0,0,1,30.9,14.614l-3.435,3.349a4.832,4.832,0,0,0-1.39,4.277l.811,4.728a3.083,3.083,0,0,1-4.473,3.25l-4.246-2.232a4.831,4.831,0,0,0-4.5,0L9.422,30.218a3.083,3.083,0,0,1-4.473-3.25l.811-4.728a4.832,4.832,0,0,0-1.39-4.277L.935,14.614A3.083,3.083,0,0,1,2.644,9.355l4.747-.69a4.831,4.831,0,0,0,3.638-2.643l2.123-4.3A3.083,3.083,0,0,1,18.682,1.72Zm0,0" transform="translate(15.64 16.27)" fill="#ffeb99"/>
+    </g>
+    <path id="Path_107154" data-name="Path 107154" d="M12.863,13.029c2.521-2.347,5.032-7.923,6.154-10.628l-.336-.681a3.083,3.083,0,0,0-5.529,0l-2.123,4.3A4.831,4.831,0,0,1,7.39,8.665l-4.747.69A3.083,3.083,0,0,0,.934,14.614L4.37,17.963a4.832,4.832,0,0,1,1.389,4.277l-.811,4.728a3.083,3.083,0,0,0,4.473,3.25l3.043-1.6C14.506,21.365,8.337,17.242,12.863,13.029Zm0,0" transform="translate(0 -0.002)" fill="#ffde55"/>
+  </g>
+</svg>

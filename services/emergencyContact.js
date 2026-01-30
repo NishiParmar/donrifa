@@ -1,0 +1,17 @@
+import axios from "axios";
+import { API_NY_URL, DEFAULT_LANGUAGE, LANG } from "../lib/config";
+import { getCookie } from "../lib/session";
+import { ParseToken } from "../lib/parsers/token-parser";
+import { get, promopost } from "../lib/py-request";
+
+export const getEmergencyContact = () => {
+  let headers = {
+    // authorization: ParseToken(getCookie("token")),
+    language: getCookie(LANG) || DEFAULT_LANGUAGE,
+    platform: 3,
+  };
+
+  return axios.get(API_NY_URL + "/ride/customer/emergencyContact", {
+    headers: headers,
+  });
+};

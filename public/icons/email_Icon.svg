@@ -1,0 +1,19 @@
+<svg id="emailSvg"  xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="78" height="77" viewBox="0 0 78 77">
+  <defs>
+    <filter id="Rectangle_27272" x="0" y="0" width="78" height="77" filterUnits="userSpaceOnUse">
+      <feOffset dy="3" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feFlood flood-opacity="0.161"/>
+      <feComposite operator="in" in2="blur"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+  </defs>
+  <g id="Group_54391" data-name="Group 54391" transform="translate(9.116 6)">
+    <g transform="matrix(1, 0, 0, 1, -9.12, -6)" filter="url(#Rectangle_27272)">
+      <rect id="Rectangle_27272-2" data-name="Rectangle 27272" width="60" height="59" rx="29.5" transform="translate(9 6)" fill="#fff"/>
+    </g>
+    <g id="_646135" data-name="646135" transform="translate(17.727 20.97)">
+      <path id="Union_7" data-name="Union 7" d="M2.239,17.952a2.2,2.2,0,0,1-.959-.225l7.726-7.693,1.093,1.1a3.729,3.729,0,0,0,5.276,0l1.093-1.1,7.726,7.693a2.206,2.206,0,0,1-.959.225ZM17.524,8.976,25.25,1.283a2.216,2.216,0,0,1,.225.961V15.708a2.216,2.216,0,0,1-.225.961ZM0,15.708V2.244a2.216,2.216,0,0,1,.225-.961L7.95,8.976.225,16.669A2.216,2.216,0,0,1,0,15.708Zm11.155-5.636L1.28.225A2.2,2.2,0,0,1,2.239,0h21a2.206,2.206,0,0,1,.959.225L14.32,10.072a2.237,2.237,0,0,1-3.166,0Z" transform="translate(0 0)" fill="#B68150"/>
+    </g>
+  </g>
+</svg>

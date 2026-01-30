@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="34" height="21" viewBox="0 0 34 21">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectangle_17730" data-name="Rectangle 17730" width="23" height="13" transform="translate(20 138)" fill="#fff" stroke="#707070" stroke-width="1"/>
+    </clipPath>
+  </defs>
+  <g id="Group_25936" data-name="Group 25936" transform="translate(22 5680)">
+    <rect id="Rectangle_17731" data-name="Rectangle 17731" width="34" height="21" rx="2" transform="translate(-22 -5680)" fill="#182e70"/>
+    <g id="Mask_Group_157" data-name="Mask Group 157" transform="translate(-36 -5814)" clip-path="url(#clip-path)">
+      <g id="mastercard" transform="translate(21.178 138)">
+        <path id="Path_8144" data-name="Path 8144" d="M12.905,13.356A6.453,6.453,0,1,1,6.453,6.9,6.453,6.453,0,0,1,12.905,13.356Z" transform="translate(0 -6.902)" fill="#e2574c"/>
+        <path id="Path_8145" data-name="Path 8145" d="M20.257,6.9A6.417,6.417,0,0,0,16.4,8.189h.005a5.53,5.53,0,0,1,.625.584l-1.343.021a6.637,6.637,0,0,0-.583.684h2.367a6,6,0,0,1,.5.643H14.678a6.431,6.431,0,0,0-.33.643h4a5.5,5.5,0,0,1,.278.623H14.111a6.216,6.216,0,0,0-.179.683h4.882c.048.223.085.43.11.64H13.835c-.021.212-.032.428-.032.645H18.96a5.67,5.67,0,0,1-.039.645H13.835q.033.328.1.645h4.874c-.05.209-.108.42-.181.638H14.1a6.266,6.266,0,0,0,.243.644h4.008a5.879,5.879,0,0,1-.376.643H14.666a6.28,6.28,0,0,0,.43.648l2.378.035a6.282,6.282,0,0,1-.7.6c.013.01-.379,0-1.15-.014A6.453,6.453,0,1,0,20.257,6.9Z" transform="translate(-6.056 -6.902)" fill="#f4b459"/>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="94" height="94" viewBox="0 0 94 94">
+  <defs>
+    <filter id="Ellipse_12" x="0" y="0" width="94" height="94" filterUnits="userSpaceOnUse">
+      <feOffset dx="1" dy="1" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="7.5" result="blur"/>
+      <feFlood flood-color="#eda076" flood-opacity="0.18"/>
+      <feComposite operator="in" in2="blur"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+  </defs>
+  <g id="Group_57515" data-name="Group 57515" transform="translate(21 21.864)">
+    <g transform="matrix(1, 0, 0, 1, -21, -21.86)" filter="url(#Ellipse_12)">
+      <g id="Ellipse_12-2" data-name="Ellipse 12" transform="translate(21.5 21.5)" fill="#fff" stroke="#fff" stroke-width="1">
+        <circle cx="24.5" cy="24.5" r="24.5" stroke="none"/>
+        <circle cx="24.5" cy="24.5" r="24" fill="none"/>
+      </g>
+    </g>
+    <g id="Group_54457" data-name="Group 54457" transform="translate(15.5 12.635)">
+      <g id="Group_53117" data-name="Group 53117">
+        <path id="Path_127661" data-name="Path 127661" d="M16.569,24.069l-.708-2.18-.708,2.18H12.86l1.855,1.348-.708,2.178,1.854-1.346,1.854,1.346-.708-2.178,1.855-1.348Z" transform="translate(-6.744 -4.884)" fill="#B68150"/>
+        <path id="Path_127662" data-name="Path 127662" d="M10.17,24.114l-.708-2.18-.709,2.18H6.461l1.854,1.348L7.608,27.64l1.854-1.346,1.854,1.344-.708-2.176,1.854-1.348Z" transform="translate(-6.461 -4.886)" fill="#B68150"/>
+        <path id="Path_127663" data-name="Path 127663" d="M25.261,24.069H22.968l-.708-2.18-.708,2.18H19.26l1.854,1.348-.708,2.178,1.854-1.346,1.854,1.344-.707-2.176Z" transform="translate(-7.028 -4.884)" fill="#B68150"/>
+        <path id="Path_127664" data-name="Path 127664" d="M15.8,12.7a4.3,4.3,0,1,0-4.3-4.3A4.305,4.305,0,0,0,15.8,12.7Zm0-7.646A3.345,3.345,0,1,1,12.456,8.4,3.349,3.349,0,0,1,15.8,5.052Z" transform="translate(-6.684 -4.096)" fill="#B68150"/>
+        <path id="Path_127665" data-name="Path 127665" d="M21.924,19.4c0-1.984-1.627-4.3-6.212-4.3S9.5,17.413,9.5,19.4v.478H21.924ZM10.5,18.919c.3-1.757,2.281-2.867,5.216-2.867s4.916,1.111,5.216,2.867Z" transform="translate(-6.596 -4.583)" fill="#B68150"/>
+      </g>
+    </g>
+  </g>
+</svg>

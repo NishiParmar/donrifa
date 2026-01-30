@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="20" height="20" viewBox="0 0 20 20">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectangle_17755" data-name="Rectangle 17755" width="20" height="20" fill="#fff" stroke="#707070" stroke-width="1"/>
+    </clipPath>
+  </defs>
+  <g id="Mask_Group_159" data-name="Mask Group 159" clip-path="url(#clip-path)">
+    <g id="lightning-bolt-shadow" transform="translate(5.011 -0.062)">
+      <path id="Path_8159" data-name="Path 8159" d="M16.222,5.174A.555.555,0,0,0,15.82,5a.652.652,0,0,0-.142.024L11,6.178,13.021.709A.484.484,0,0,0,13.08.5a.468.468,0,0,0-.154-.348A.524.524,0,0,0,12.548,0H8.674a.536.536,0,0,0-.331.106.506.506,0,0,0-.189.272L5.78,10.123a.441.441,0,0,0,.154.461.547.547,0,0,0,.366.13.628.628,0,0,0,.142-.012l4.8-1.193L8.91,19.053a.448.448,0,0,0,.053.354.5.5,0,0,0,.3.225,1.009,1.009,0,0,0,.165.023.519.519,0,0,0,.5-.3L16.3,5.693A.443.443,0,0,0,16.222,5.174Z" transform="translate(-5.767)" fill="#fff"/>
+    </g>
+  </g>
+</svg>
